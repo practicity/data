@@ -1,0 +1,877 @@
+[
+  
+  
+  
+  {
+    "title": "13thfl",
+    "url": "https://practi.city/locations/13thfl/",
+    "name": "Hanon Fuller's Appartment",
+    "locationid": "13THFL",
+    "description": "A murder had been commited in PractiCity in Hanon Fuller's appartment on the 13th floor...Stepping into the simulation apartment, students explore a realistic, fully furnished living space, kitchenette, and bathroom. They interact with diverse surfaces—like smudged glass and textured carpets—to practice hands-on evidence recovery. Learners manually operate blackout shades and dimmable lights, creating essential low-light conditions for alternate light source testing. Scattered everyday props, such as discarded cups and tools, wait to be processed, allowing trainees to utilize their forensic kits exactly as they would in a genuine field investigation.",
+    "tags": ["Criminal-Justice"],
+    "screenshot1": "/images/locations/CRIMESCENE.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Artwapt",
+    "url": "https://practi.city/locations/artwapt/",
+    "name": "ARTWICK International Aiport",
+    "locationid": "ARTWAPT",
+    "description": "Navigating the ARTWICK International Airport, travellers and professionals in a fully integrated AOCC and terminal environment. Participants engage with authentic CUTE workstations, monitor dynamic FIDS boards, and troubleshoot baggage flows via active BHS interfaces. The personnel coordinates turnaround milestones with ramp operators managing GSE. This dynamic ecosystem prioritizes collaborative problem-solving, forcing professionals to resolve real-time logistical bottlenecks and passenger flow protocols within a high-stakes, multi-agency aviation hub.",
+    "tags": ["Aerospace"],
+    "screenshot1": "/images/locations/ARTWAPT.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+      { "title": "FlightGear", "url": "https://practi.city/solutions/flightgear/" },
+      
+      { "title": "PROJECT AIRSIM", "url": "https://practi.city/solutions/project-airsim/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Artwatc",
+    "url": "https://practi.city/locations/artwatc/",
+    "name": "ARTWICK Air Traffic Control",
+    "locationid": "ARTWATC",
+    "description": "The aerodrome simulation facility features a high-fidelity 360-degree Out-the-Window (OTW) visual projection system, rendering dynamic meteorological conditions and complex ground traffic. Workstations mirror active TWR configurations, equipped with Voice Communication Control Systems (VCCS) for VHF radio frequency management and landline coordination. Consoles provide direct interfaces with Advanced Surface Movement Guidance and Control Systems (A-SMGCS) and Electronic Flight Progress Strips (EFPS) to sequence IFR/VFR movements. The immersive setup includes integrated AWOS data displays and functional emergency crash networks.",
+    "tags": ["Aerospace"],
+    "screenshot1": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Air_traffic_controller_Skyguide_at_Airport_Zurich.jpg?_=20191023184522",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Cinematrix",
+    "url": "https://practi.city/locations/cinematrix/",
+    "name": "CINEMATRIX Theater",
+    "locationid": "CINEMATRIX",
+    "description": "Stop watching the screen and start questioning your reality in a world where the line between fiction and truth disappears.Surrender to mind-bending simulations and experiential masterpieces—the game has already begun, are you ready to play?",
+    "tags": ["Simulation"],
+    "screenshot1": "/images/locations/THEATER.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Learning by doing and not teaching :)", "url": "https://practi.city/articles/2026-3-10-learningbydoingshortmovie/" },
+      
+      { "title": "The Rehearsal Trailer by Nathan Fielder", "url": "https://practi.city/articles/2026-4-1-therehearsaltrailerbynathanfielder/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" },
+      
+      { "title": "Overte", "url": "https://practi.city/solutions/overte/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Cityhall",
+    "url": "https://practi.city/locations/cityhall/",
+    "name": "PractiCity City Hall",
+    "locationid": "CITYHALL",
+    "description": "A multi-service public concourse equipped with automated queue management kiosks and Citizen Relationship Management (CRM) processing terminals. Departmental service bays integrate Electronic Document Management Systems (EDMS) for vital records processing and POS hardware for municipal fee collection. Adjoining planning workstations utilize active Geographic Information Systems (GIS) mapping displays. The facility includes a scalable council chamber featuring a formalized dais, integrated parliamentary voting panels, and live PEG broadcast A/V control consoles.",
+    "tags": ["Policy"],
+    "screenshot1": "/images/locations/CITYHALL.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Cutting the Budget: A Classroom Simulation of Federal Spending Trade-offs", "url": "https://practi.city/articles/2026-4-1-cuttingthebudgetaclassroomsimulatio/" },
+      
+      { "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },
+      
+      { "title": "Georgetown Law’s National Security Crisis Simulation: Integrating Law and Policy", "url": "https://practi.city/articles/2026-4-1-georgetownlawsnationalsecuritycrisi/" },
+      
+      { "title": "Immersive Poverty Simulation in Undergraduate Nursing and Nutrition Education (School of Nursing and Health Sciences)", "url": "https://practi.city/articles/2026-4-1-immersivepovertysimulationinundergr/" },
+      
+      { "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "Citybound", "url": "https://practi.city/solutions/citybound/" },
+      
+      { "title": "CupCarbon", "url": "https://practi.city/solutions/cupcarbon/" },
+      
+      { "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" },
+      
+      { "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },
+      
+      { "title": "HELICS", "url": "https://practi.city/solutions/helics/" },
+      
+      { "title": "Kepler.gl", "url": "https://practi.city/solutions/kepler-gl/" },
+      
+      { "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" },
+      
+      { "title": "OpenSimply", "url": "https://practi.city/solutions/opensimply/" },
+      
+      { "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },
+      
+      { "title": "QGIS", "url": "https://practi.city/solutions/qgis/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Debrief",
+    "url": "https://practi.city/locations/debrief/",
+    "name": "The DEBRIEF Magazine",
+    "locationid": "DEBRIEF",
+    "description": "The DEBRIEF magazine integrates a multi-platform editorial bullpen with a fully operational production facility and newsroom. Workstations utilize networked DAM and CMS platforms for digital publishing and cross-media syndication. The adjoining digital studio features an acoustically treated A/V stage equipped with NLE bays, DMX lighting grids, and broadcast multichannels encoders. The in-house printing plant incorporates automated CTP imaging, high-speed digital offset presses, RIP servers, and a mechanized bindery line for complete end-to-end print and digital media deployment.",
+    "tags": ["Communication"],
+    "screenshot1": "/images/locations/DEBRIEF.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Service and Experiential Learning at Loyola University Chicago (Loyola University Chicago)", "url": "https://practi.city/articles/2026-4-1-serviceandexperientiallearningatloy/" },
+      
+      { "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },
+      
+      { "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Derrick",
+    "url": "https://practi.city/locations/derrick/",
+    "name": "DERRICK Oil Well",
+    "locationid": "DERRICK",
+    "description": "Derrick Oil Well environment features a centralized DCS control room equipped with multi-monitor HMI consoles and active SCADA telemetry feeds. The facility integrates offshore rig interfaces, including BOP control panels and automated ESD system triggers. Connected processing nodes utilize networked RTUs and PLCs to replicate flow rate and pressure management. The suite includes real-time CCTV monitoring arrays and predictive maintenance dashboards, enabling comprehensive oversight of upstream extraction, midstream routing, and connected refinery operations.",
+    "tags": ["Energy"],
+    "screenshot1": "/images/locations/DERRICK.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "ADC Well Control Simulation | Mastering Control with Simulator", "url": "https://practi.city/articles/2026-3-10-adcwellcontrolsimulation/" },
+      
+      { "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },
+      
+      { "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" },
+      
+      { "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },
+      
+      { "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },
+      
+      { "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Dewey",
+    "url": "https://practi.city/locations/dewey/",
+    "name": "DEWEY K12 School",
+    "locationid": "DEWEY",
+    "description": "The Dewey K-12 ecosystem immerses education professionals in a dynamic, centralized instructional facility. Participants navigate modular learning zones equipped with intuitive smart-panels and integrated learning management interfaces. The administrative suite allows personnel to engage with secure access control nodes, real-time attendance dashboards, and automated emergency broadcast consoles. Experiential media centers and STEM labs offer tangible environments for pedagogical practice, enabling staff to coordinate active learning configurations while maintaining strict oversight of campus security and digital device deployment.",
+    "tags": ["Experiential-Learning"],
+    "screenshot1": "/images/locations/DEWEY.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },
+      
+      { "title": "Experiential Learning in the College of Arts and Sciences: The Dean's Summer Fellowship at the University of Dayton", "url": "https://practi.city/articles/2026-4-1-experientiallearninginthecollegeofa/" },
+      
+      { "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },
+      
+      { "title": "Implementation of Students’ Experiential English Learning through Technology: Case Study", "url": "https://practi.city/articles/2026-4-1-explearningenglishteaching/" },
+      
+      { "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },
+      
+      { "title": "Full-Scale Active Shooter Response Drill at Fargo’s Davies High School — Report by Amy Unruh (WDAY 6 News)", "url": "https://practi.city/articles/2026-4-1-fullscaleactiveshooterresponsedrill/" },
+      
+      { "title": "Student-Run Simulated Workplace: Experiential Learning and Workforce Preparation in High School", "url": "https://practi.city/articles/2026-4-1-studentrunsimulatedworkplaceexperie/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "Open Source Physics (OSP)", "url": "https://practi.city/solutions/opensourcephysics/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Dghosp",
+    "url": "https://practi.city/locations/dghosp/",
+    "name": "David Gaba Hospital",
+    "locationid": "DGHOSP",
+    "description": "The clinical simulation facility immerses healthcare personnel in high-acuity environments, bridging ED trauma bays with fully functional OR and ICU suites. Practitioners engage in dynamic patient care utilizing high-fidelity simulators and live EHR charting terminals. The setting demands rapid clinical reasoning, prompting teams to execute ACLS protocols using authentic crash carts, telemetry monitors, and infusion pumps. Integrated AV tracking and two-way observation galleries facilitate seamless interprofessional monitoring and structured debriefings of complex clinical workflows.",
+    "tags": ["Emergency-Response","Workforce-Development"],
+    "screenshot1": "/images/locations/DGHOSP.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "ERBXSIM simulation Real-World EMT Immersive Training", "url": "https://practi.city/articles/2026-4-1-erbxsimambulancesim/" },
+      
+      { "title": "Designing an Enterprise-wide Healthcare Simulation Program: Planning, Debriefing, and Interprofessional Collaboration", "url": "https://practi.city/articles/2026-4-1-designinganenterprisewidehealthcare/" },
+      
+      { "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },
+      
+      { "title": "Real Life Trauma Simulation Training by Orlando Medical Institute", "url": "https://practi.city/articles/2026-4-1-orlandotrainingfacilities/" },
+      
+      { "title": "Patient-Specific Lifelike Medical Simulation for Safer Surgery (Peter Weinstock)", "url": "https://practi.city/articles/2026-4-1-patientspecificlifelikemedicalsimul/" },
+      
+      { "title": "Preparing a U.S. Pediatric Hospital for a Potential Ebola Patient: A Simulation-Based Readiness Exercise", "url": "https://practi.city/articles/2026-4-1-preparingauspediatrichospitalforapo/" },
+      
+      { "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },
+      
+      { "title": "Reducing Medical Anxiety in Preschoolers Through Hospital Simulation Workshops in Northern Portugal", "url": "https://practi.city/articles/2026-4-1-reducingmedicalanxietyinpreschooler/" },
+      
+      { "title": "Sequential Simulation of Healthcare Pathways at Imperial College London", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationofhealthcarepat/" },
+      
+      { "title": "Sequential Simulation: Reenacting Patient Journeys to Engage Stakeholders in Healthcare", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationreenactingpatie/" },
+      
+      { "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },
+      
+      { "title": "Simulation-Based Training for Delivering Bad News in Medicine (Dr. Satchford)", "url": "https://practi.city/articles/2026-4-1-simulationbasedtrainingfordeliverin/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Ender",
+    "url": "https://practi.city/locations/ender/",
+    "name": "ENDER and Sons Workshop",
+    "locationid": "ENDER",
+    "description": "The ENDER advanced manufacturing multi purposes center hosts industrial professionals in a dynamic, agile production floor. This company seamlessly creates workflows between subtractive CNC milling centers and high-resolution additive manufacturing) prototyping bays. The flexible layout allows personnel to execute rapid tooling transitions, engaging with multi-axis cutting, TIG/MIG welding cells, and climate-controlled finishing enclosures with active LEV. Real-time CAD/CAM telemetry and lean staging zones challenge teams to optimize micro-series fabrication while managing integrated quality control and cross-functional operations.",
+    "tags": ["Simulated-Workplace"],
+    "screenshot1": "/images/locations/ENDER.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Augmented Reality for Welding Training: Miller Electric's Augmented Arc", "url": "https://practi.city/articles/2026-4-1-augmentedrealityforweldingtrainingm/" },
+      
+      { "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "CAMotics", "url": "https://practi.city/solutions/camotics/" },
+      
+      { "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },
+      
+      { "title": "ChiliPeppr", "url": "https://practi.city/solutions/chilipeppr/" },
+      
+      { "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },
+      
+      { "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },
+      
+      { "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },
+      
+      { "title": "KIRI:MOTO", "url": "https://practi.city/solutions/kiri-moto/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Ericsson",
+    "url": "https://practi.city/locations/ericsson/",
+    "name": "ERICSSON Social Center",
+    "locationid": "ERICSSON",
+    "description": "The Ericsson Social Services Center is a PractiCity quintessential municipal administration office engineered for versatile activities. The layout features modular open-plan intake cubicles, a typical high-traffic waiting reception, and enclosed interview rooms. Environments are equipped with functional CMS database terminals, VoIP telecommunications, and standardized agency forms. Adaptable privacy partitions and adjustable ambient noise controls enable seamless configuration of diverse casework scenarios, supporting multi-disciplinary simulations ranging from routine public assistance triaging to complex family welfare interventions.",
+    "tags": ["Simulation"],
+    "screenshot1": "/images/locations/ERICSSON.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "MILES: A Virtual Human Platform for Teaching Motivational Interviewing (USC Institute for Creative Technologies & School of Social Work)", "url": "https://practi.city/articles/2026-4-1-milesavirtualhumanplatformforteachi/" },
+      
+      { "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Finsim",
+    "url": "https://practi.city/locations/finsim/",
+    "name": "FINSIM Bank",
+    "locationid": "FINSIM",
+    "description": "The FINSIM Bank is a high-functioning retail and commercial branch environment. The layout features integrated teller pods equipped with active TCRs (Teller Cash Recyclers) and live CBS (Core Banking System) interfaces for executing transactions and triggering AML/BSA compliance protocols. Adjacent advisory suites facilitate corporate lending scenarios utilizing real-time CRM and KYC software. Configurable self-service vestibules with functional ITMs and adjustable physical security barriers support diverse situated learning, from routine business account onboarding to complex fraud escalation and vault operations.",
+    "tags": ["Corporate-Training"],
+    "screenshot1": "/images/locations/FINSIM.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },
+      
+      { "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },
+      
+      { "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Firest",
+    "url": "https://practi.city/locations/firest/",
+    "name": "Gary Klein Fire Station",
+    "locationid": "FIREST",
+    "description": "The Gary Klein Fire Station facility is equiped simple to complex dynamic emergency response. it features a watch desk equipped with live CAD (Computer-Aided Dispatch) terminals and station-wide alerting systems. Configurable apparatus bays, adjacent SCBA fill stations, and decontamination zones support rapid turnout logistics. Modular settings, from the dayroom to the hose tower, enable diverse crisis reaction, ranging from routine rig checks to high-stress Incident Command and multi-company deployment scenarios.",
+    "tags": ["Emergency-Response","Workforce-Development"],
+    "screenshot1": "/images/locations/FIREST.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Design and Implementation of a Hands-On Fire Protection Training Center — Randy Corson, CORSON Fire & Security", "url": "https://practi.city/articles/2026-4-1-designandimplementationofahandsonfi/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Homernpp",
+    "url": "https://practi.city/locations/homernpp/",
+    "name": "Homer Simson Nuclear Plant",
+    "locationid": "HOMERNPP",
+    "description": "HSNPP controls and monitors one Small Modular Reactor (SMR). The  command center is geared with advanced Human-Machine Interfaces (HMIs) and active Distributed Control System (DCS) consoles for precise reactivity management. The environment features hard-panel annunciators, Reactor Protection System (RPS) readouts, and integrated workstations for Emergency Operating Procedure (EOP) execution. A real-time primary and secondary coolant loop parameters display system, while isolated diagnostic panels allow for the active monitoring of turbine-generator synchronizations and containment vessel integrity.",
+    "tags": ["Energy"],
+    "screenshot1": "/images/locations/HOMERNPP.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Kemsym",
+    "url": "https://practi.city/locations/kemsym/",
+    "name": "KEMSYM Chemicals",
+    "locationid": "KEMSYM",
+    "description": "KEMSYM Chemicals facility immerses process engineers in a high-fidelity continuous manufacturing environment. Professionals navigate complex organic synthesis and fluid dynamics scenarios via a centralized DCS interface featuring real-time thermodynamic and molecular reaction telemetry. The plant floor provides critical infrastructure, challenging personnel to manage exothermic runaway reactions, manipulate PID control loops, and stabilize multi-phase distillation columns. Integrated SCADA dashboards and automated SIS triggers allow teams to execute dynamic process safety management during critical chemical production workflows.",
+    "tags": ["Chemistry"],
+    "screenshot1": "/images/locations/KEMSYM.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+      { "title": "ASALI", "url": "https://practi.city/solutions/asali/" },
+      
+      { "title": "BioSTEAM", "url": "https://practi.city/solutions/biosteam/" },
+      
+      { "title": "Cantera", "url": "https://practi.city/solutions/cantera/" },
+      
+      { "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },
+      
+      { "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Kolblib",
+    "url": "https://practi.city/locations/kolblib/",
+    "name": "The KOLB Library",
+    "locationid": "KOLBLIB",
+    "description": "The David Kolb library specializes in Experiential Learning and Situated Learning fields of academic knowledge. it is oppenned to researchers and to the general public.",
+    "tags": ["Curriculum-Design","Experiential-Learning"],
+    "screenshot1": "/images/locations/KOLBLIB.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Ten-Year Forecast 2014: Global Simulation Corps", "url": "https://practi.city/articles/2026-3-10-globalsimulationcorp/" },
+      
+      { "title": "Advocating experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos1/" },
+      
+      { "title": "Running experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos2/" },
+      
+      { "title": "A Stepwise Framework for Designing Educational Simulations", "url": "https://practi.city/articles/2026-4-1-astepwiseframeworkfordesigningeduca/" },
+      
+      { "title": "Blended Learning Simulation in the Classroom: Building Decision-Making Capacity (Ken, NexLearn Webinar)", "url": "https://practi.city/articles/2026-4-1-blendedlearningsimulationintheclass/" },
+      
+      { "title": "Bridging the Graduate-to-Work Gap: Like Literally's Model for Early-Career Training, Manager Enablement, and Peer Video Learning", "url": "https://practi.city/articles/2026-4-1-bridgingthegraduatetoworkgaplikelit/" },
+      
+      { "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" },
+      
+      { "title": "Empowerment", "url": "https://practi.city/articles/2026-4-1-poemsimulatedworkplace/" },
+      
+      { "title": "Simulation to Support Adult Learners: Theoretical Foundations and Practice", "url": "https://practi.city/articles/2026-4-1-simulationtosupportadultlearnersthe/" },
+      
+      { "title": "Situated Learning and Communities of Practice: Insights from Etienne Wenger", "url": "https://practi.city/articles/2026-4-1-situatedlearningandcommunitiesofpra/" },
+      
+      { "title": "Top Tips for Designing and Facilitating Classroom Simulations", "url": "https://practi.city/articles/2026-4-1-toptipsfordesigningandfacilitatingc/" },
+      
+      { "title": "Defining and promoting Experiential Learning : from citations to a single tagline, from Kolb to Yoda", "url": "https://practi.city/articles/2026-6-1-aristotleandyoda/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Mathesis",
+    "url": "https://practi.city/locations/mathesis/",
+    "name": "Research Vessel VOYAGER",
+    "locationid": "MATHESIS",
+    "description": "Navigating with the VOYAGER Research Vessel environment, professionals operate across bridge decks. Participants interface with live ECDIS navigation suites and Class-2 Dynamic Positioning (DP) consoles, coordinating precise station-keeping for AUV and ROV Launch and Recovery Systems (LARS).",
+    "tags": ["Maritime"],
+    "screenshot1": "/images/locations/mathesis.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Murphy",
+    "url": "https://practi.city/locations/murphy/",
+    "name": "MURPHY's Law Boroughs",
+    "locationid": "MURPHY",
+    "description": "This area has never known luck. Whenever a disaster strikes PractiCity, it inevitably hits this ill-fated place. Trouble never comes alone, and time and again, multiple disasters have been observed occurring simultaneously.",
+    "tags": ["Crisis-Management","Emergency-Response","Chemistry"],
+    "screenshot1": "/images/locations/MURPHY.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },
+      
+      { "title": "Experiential Earthquake Training: Kobe 1995 Simulation and Predicted Hanshin Scenario", "url": "https://practi.city/articles/2026-4-1-experientialearthquaketrainingkobe1/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Pansim",
+    "url": "https://practi.city/locations/pansim/",
+    "name": "PANSIM World Organisation",
+    "locationid": "PANSIM",
+    "description": "The PANSIM headquarters centers on a massive Plenary Chamber equipped with biometric voting nodes, real-time polyglot translation headsets, and expansive electronic tally boards. Adjacent specialized committee annexes house secure data terminals for accessing geopolitical intelligence and subject-matter expert briefs. Integrated digital dockets distribute treaties, compliance frameworks, and international law mandates directly to delegate workstations. The facility supports complex multilateral negotiations, the drafting of binding resolutions, and the execution of strict, weighted voting protocols on global interventions.",
+    "tags": ["Policy"],
+    "screenshot1": "/images/locations/PANSIM.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Mock Conference - 25/10/16 - Transport in London", "url": "https://practi.city/articles/2026-4-1-londonmetunimockconf/" },
+      
+      { "title": "A Student-Led Simulation of the UNFCCC Paris Climate Negotiations (COP21)", "url": "https://practi.city/articles/2026-4-1-astudentledsimulationoftheunfcccpar/" },
+      
+      { "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },
+      
+      { "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },
+      
+      { "title": "Inaugural ICC Mediation Asia-Pacific Competition Final: Remarks by James Pearson (ACCI) and Live Simulated Commercial Mediation", "url": "https://practi.city/articles/2026-4-1-inauguraliccmediationasiapacificcom/" },
+      
+      { "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },
+      
+      { "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },
+      
+      { "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },
+      
+      { "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },
+      
+      { "title": "Veronica Kitchen on Teaching World Politics Through Simulations and Games", "url": "https://practi.city/articles/2026-4-1-veronicakitchenonteachingworldpolit/" },
+      
+      { "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Piaget",
+    "url": "https://practi.city/locations/piaget/",
+    "name": "JEAN PIAGET Reasearch Center",
+    "locationid": "PIAGET",
+    "description": "The research complex where professionals operate across adaptable dry, wet, and cleanroom environments governed by stringent EHS protocols and biometric access points. Participants utilize modular diagnostic arrays, secure fume hoods, and integrated LIMS workstations to execute experimental SOPs spanning quantum, organic, and materials science domains. Facilitators monitor from elevated observation galleries, evaluating how personnel manage restricted HazMat workflows, cross-disciplinary collaboration, containment protocols within a rigorously controlled, multi-tiered scientific ecosystem.",
+    "tags": ["Physics"],
+    "screenshot1": "/images/locations/PIAGET.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+      { "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" },
+      
+      { "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },
+      
+      { "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },
+      
+      { "title": "gprMax", "url": "https://practi.city/solutions/gprmax/" },
+      
+      { "title": "MFEM", "url": "https://practi.city/solutions/mfem/" },
+      
+      { "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },
+      
+      { "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },
+      
+      { "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },
+      
+      { "title": "OpenParEM", "url": "https://practi.city/solutions/openparem/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Policest",
+    "url": "https://practi.city/locations/policest/",
+    "name": "PractiCity Police Station",
+    "locationid": "POLICEST",
+    "description": "The Practicity Police Department facility features a centralized Real-Time Crime Center (RTCC) dominated by a multi-screen Computer-Aided Dispatch (CAD) and ALPR tracking videowall. The secure perimeter includes a reinforced sally port leading directly to a standardized booking area equipped with live-scan AFIS terminals and tamper-evident evidence processing lockers. Adjacent tactical briefing rooms are outfitted with interactive digital whiteboards and encrypted Records Management System (RMS) terminals for intelligence dissemination, while transparent, acoustically isolated holding cells allow for continuous visual monitoring.",
+    "tags": ["Criminal-Justice","Crisis-Management","Police-Training"],
+    "screenshot1": "/images/locations/POLICEST.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Hydra Suite Immersive Training for Missing Person Investigations in a Police Sciences Department", "url": "https://practi.city/articles/2026-4-1-hydrasuiteimmersivetrainingformissi/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Practiport",
+    "url": "https://practi.city/locations/practiport/",
+    "name": "PractiCity Port",
+    "locationid": "PRACTIPORT",
+    "description": "Operating within the maritime deep-water port, professionals navigate dynamic container yards and Ro-Ro terminals integrated with a live TOS interface. Participants coordinate TEU logistics using STS crane controls and SCADA-monitored RTG staging areas. The environment enforces strict ISPS Code compliance, featuring NII container scanning portals, RFID gate automation, and secure VTS observation decks. This high-stress ecosystem forces personnel to manage complex multimodal freight flows while executing rapid interdiction protocols against contraband and perimeter security breaches.",
+    "tags": ["Maritime"],
+    "screenshot1": "/images/locations/PRACTIPORT.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+      { "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Praxis",
+    "url": "https://practi.city/locations/praxis/",
+    "name": "PRAXIS Art Center",
+    "locationid": "PRAXIS",
+    "description": "Stepping into the Praxis Art Center, visitors are greeted by bright, open-plan gallery spaces with movable walls, allowing them to physically curate exhibitions or stage immersive art installations. The heart of the center features an inviting, tiered amphitheater equipped with large presentation screens, perfect for participating in dynamic guest lectures, community panel debates, or multimedia screenings. Down the hall, vibrant studio spaces invite hands-on exploration, filled with a mix of traditional supplies—like canvases, paints, and sculpting clay—alongside accessible digital drawing tablets. The entire environment feels alive and adaptable, empowering users to easily transform the space from a quiet, reflective art showing into bustling, collaborative creative events.",
+    "tags": ["Creativity"],
+    "screenshot1": "/images/locations/PRAXIS.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Student Internship Narratives in Liberal Arts: Bennett-Guzman, Shah, and Abdi at the University of Minnesota", "url": "https://practi.city/articles/2026-4-1-studentinternshipnarrativesinlibera/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Rasmussen",
+    "url": "https://practi.city/locations/rasmussen/",
+    "name": "RASMUSSEN Space Center",
+    "locationid": "RASMUSSEN",
+    "description": "The Rasmussen Space Center sends rockets in space.",
+    "tags": ["Aerospace"],
+    "screenshot1": "/images/locations/RASMUSSEN.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "OpenRocket", "url": "https://practi.city/solutions/openrocket/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Smogside",
+    "url": "https://practi.city/locations/smogside/",
+    "name": "SMOGSIDE Burroughs",
+    "locationid": "SMOGSIDE",
+    "description": "Smogside crouches in PractiCity’s industrial basin, where decommissioned smokestacks loom over half-occupied tenements and the air hangs heavy with a metallic haze that never clears. Zoned for redevelopment decades ago, the district instead calcified into a liminal sprawl of perpetual emergency—boarded windows beside lit apartments, streets where sirens wail at all hours yet help arrives on inexplicable schedules, and police presence so constant yet so unpredictable that locals survive in wary silence, aware that here, law is exercised with theatrical frequency but no promises of protection, leaving the Burroughs suspended between ruin and a strange, curated disorder that keeps outsiders away.",
+    "tags": ["Criminal-Justice","Police-Training"],
+    "screenshot1": "/images/locations/SMOGSIDE.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "ForReal Training Simulation Exercise", "url": "https://practi.city/articles/2026-3-10-forrealuk/" },
+      
+      { "title": "A Modular Law-Enforcement Training Village: Design, Scenarios, and Preparedness", "url": "https://practi.city/articles/2026-4-1-amodularlawenforcementtrainingvilla/" },
+      
+      { "title": "A Scenario-Based Police Training Village in Singapore: Design, Resources, and Outcomes", "url": "https://practi.city/articles/2026-4-1-ascenariobasedpolicetrainingvillage/" },
+      
+      { "title": "Crowd Management Simulation : reaching the edge of what can be possibly simulated ?", "url": "https://practi.city/articles/2026-4-1-crowdmgtpolice/" },
+      
+      { "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },
+      
+      { "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Steelrise",
+    "url": "https://practi.city/locations/steelrise/",
+    "name": "STEELRISE Construction Site",
+    "locationid": "STEELRISE",
+    "description": "At the STEELIRISE Construction site, the environment offers dynamic, hands-on exposure ranging from topography to applied BIM management and clash detection. The operational staging area features modular formwork systems, live heavy plant machinery, and IoT-enabled sensors for real-time structural monitoring. Across the zone, participants utilize total station theodolites and automated drone fleets to execute precise topographical surveys, enabling the coordination of complex, multi-phase civil engineering logistics and the rigorous testing of safety protocols (LO/TO)in high-stakes scenarios.",
+    "tags": ["Construction"],
+    "screenshot1": "/images/locations/STEELRISE.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Learn by doing at the Building Leadership Simulation Centre", "url": "https://practi.city/articles/2026-3-10-blscconstructionsitesimulator/" },
+      
+      { "title": "Interactive Simulation-Based Training for Australia's Construction Sector: The Building Leadership Simulation Center", "url": "https://practi.city/articles/2026-4-1-interactivesimulationbasedtrainingf/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Truman",
+    "url": "https://practi.city/locations/truman/",
+    "name": "TRUMAN Venues",
+    "locationid": "TRUMAN",
+    "description": "Operating within the TRUMAN Venues simulation complex, professionals manage scalable exhibition halls and high-capacity auditoriums. Participants interface with centralized BMS dashboards, DMX-networked A/V control rooms, and dynamic FOH/BOH RFID access points. The environment features modular staging, motorized rigging grids, and integrated POS terminals for high-volume F&B logistics. This immersive ecosystem requires personnel to actively monitor live CCTV and PA networks, executing rapid crowd control, ADA compliance, and emergency egress protocols during high-fidelity, multi-stage event scenarios.",
+    "tags": ["Curriculum-Design"],
+    "screenshot1": "/images/locations/TRUMAN.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "From Training to Learning: Social and Informal, Learner-Centric Workplace Development", "url": "https://practi.city/articles/2026-4-1-fromtrainingtolearningsocialandinfo/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Wbusc",
+    "url": "https://practi.city/locations/wbusc/",
+    "name": "WENGER Business Center",
+    "locationid": "WBUSC",
+    "description": "The Wenger Business Center offers dynamic corporate workspaces, executive boardrooms, and multi-tenant agile environments. Participants interface with centralized IT Network Operations Center (NOC) dashboards, high-fidelity Unified Communications (UC) telepresence grids, and automated space-utilization portals. The facility features biometric visitor management kiosks, integrated smart-building BMS controls, and secure data enclaves. This immersive corporate ecosystem challenges personnel to manage complex facility logistics, resolve critical network infrastructure outages, and execute rapid business continuity and data privacy protocols during high-stakes corporate operational scenarios.",
+    "tags": ["Business-Administration"],
+    "screenshot1": "/images/locations/WBUSC.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "HELVARTIS – 20 years of hands-on training", "url": "https://practi.city/articles/2026-3-10-helvartis/" },
+      
+      { "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },
+      
+      { "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },
+      
+      { "title": "Immersive Enterprise IT Simulations for Service Management Maturity", "url": "https://practi.city/articles/2026-4-1-immersiveenterpriseitsimulationsfor/" },
+      
+      { "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },
+      
+      { "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },
+      
+      { "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },
+      
+      { "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },
+      
+      { "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },
+      
+      { "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" },
+      
+      { "title": "Simulation-Based Learning for Enterprise IT Service Management", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforenterpris/" },
+      
+      { "title": "Immersive In-Room Simulations for Enterprise IT Service Management Maturity", "url": "https://practi.city/articles/2026-4-3-immersiveinroomsimulationsforenterp/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "GNS3", "url": "https://practi.city/solutions/gns3/" },
+      
+      { "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },
+      
+      { "title": "NS-3", "url": "https://practi.city/solutions/ns3/" },
+      
+      { "title": "OMNeT++", "url": "https://practi.city/solutions/omnet/" }
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Court",
+    "url": "https://practi.city/locations/court/",
+    "name": "PractiCity Court House",
+    "locationid": "COURT",
+    "description": "The multi-chamber judicial complex features specialized courtrooms configurable for criminal, familial, commercial, and labor law proceedings. Each space is accessed via secure screening vestibules with digital docket displays. Individual courtrooms center on an elevated judge's bench equipped with duress alarms and secure egress. Opposing counsel tables and bailiff stations integrate with flat-screen arrays for digital evidence presentation and remote testimony video-conferencing. The facilities include segregated public galleries, secure witness stands, and acoustically isolated deliberation suites for moot proceedings and verdicts.",
+    "tags": ["Law"],
+    "screenshot1": "/images/locations/COURTHOUSE.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },
+      
+      { "title": "Employment Tribunal Simulation: Bulldog v Cumber Futures on Political Expression and Fair Dismissal", "url": "https://practi.city/articles/2026-4-1-employmenttribunalsimulationbulldog/" },
+      
+      { "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },
+      
+      { "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },
+      
+      { "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },
+      
+      { "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },
+      
+      { "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" }
+      
+    ],
+    "solutions": [
+      
+    ]
+  },
+  
+  
+  
+  {
+    "title": "Simfac",
+    "url": "https://practi.city/locations/simfac/",
+    "name": "SIMFAC Factory",
+    "locationid": "SIMFAC",
+    "description": "The SIMFAC Factory manufactures high end industrial equipments. This plant aims to keep high environmental requirements and is a well known Practicity employer since 2005.",
+    "tags": ["Manufacturing"],
+    "screenshot1": "/images/locations/SIMFAC.jpg",
+    "screenshot2": null,
+    "articles": [
+      
+      { "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },
+      
+      { "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" },
+      
+      { "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" }
+      
+    ],
+    "solutions": [
+      
+      { "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },
+      
+      { "title": "JAAMSIM", "url": "https://practi.city/solutions/jaamsim/" },
+      
+      { "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" }
+      
+    ]
+  }
+  
+]

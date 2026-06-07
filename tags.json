@@ -1,0 +1,2878 @@
+
+
+
+
+
+[
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "3D-Modeling",
+    "slug": "3d-modeling",
+    "url": "https://practi.city/tags/3d-modeling/",
+    "count": 5,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 5,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "gprMax", "url": "https://practi.city/solutions/gprmax/" },{ "title": "OpenParEM", "url": "https://practi.city/solutions/openparem/" },{ "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" },{ "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },{ "title": "Webots", "url": "https://practi.city/solutions/webots/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Active-Learning",
+    "slug": "active-learning",
+    "url": "https://practi.city/tags/active-learning/",
+    "count": 49,
+    "counts": {
+      "posts": 0,
+      "articles": 46,
+      "solutions": 3,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Learn by doing at the Building Leadership Simulation Centre", "url": "https://practi.city/articles/2026-3-10-blscconstructionsitesimulator/" },{ "title": "Learning by doing and not teaching :)", "url": "https://practi.city/articles/2026-3-10-learningbydoingshortmovie/" },{ "title": "Advocating experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos1/" },{ "title": "Running experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos2/" },{ "title": "A Stepwise Framework for Designing Educational Simulations", "url": "https://practi.city/articles/2026-4-1-astepwiseframeworkfordesigningeduca/" },{ "title": "A Student-Led Simulation of the UNFCCC Paris Climate Negotiations (COP21)", "url": "https://practi.city/articles/2026-4-1-astudentledsimulationoftheunfcccpar/" },{ "title": "Augmented Reality for Welding Training: Miller Electric's Augmented Arc", "url": "https://practi.city/articles/2026-4-1-augmentedrealityforweldingtrainingm/" },{ "title": "Blended Learning Simulation in the Classroom: Building Decision-Making Capacity (Ken, NexLearn Webinar)", "url": "https://practi.city/articles/2026-4-1-blendedlearningsimulationintheclass/" },{ "title": "Bridging the Graduate-to-Work Gap: Like Literally's Model for Early-Career Training, Manager Enablement, and Peer Video Learning", "url": "https://practi.city/articles/2026-4-1-bridgingthegraduatetoworkgaplikelit/" },{ "title": "Cutting the Budget: A Classroom Simulation of Federal Spending Trade-offs", "url": "https://practi.city/articles/2026-4-1-cuttingthebudgetaclassroomsimulatio/" },{ "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },{ "title": "Design and Implementation of a Hands-On Fire Protection Training Center — Randy Corson, CORSON Fire & Security", "url": "https://practi.city/articles/2026-4-1-designandimplementationofahandsonfi/" },{ "title": "Employment Tribunal Simulation: Bulldog v Cumber Futures on Political Expression and Fair Dismissal", "url": "https://practi.city/articles/2026-4-1-employmenttribunalsimulationbulldog/" },{ "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },{ "title": "Experiential Learning in the College of Arts and Sciences: The Dean's Summer Fellowship at the University of Dayton", "url": "https://practi.city/articles/2026-4-1-experientiallearninginthecollegeofa/" },{ "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },{ "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" },{ "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "Implementation of Students’ Experiential English Learning through Technology: Case Study", "url": "https://practi.city/articles/2026-4-1-explearningenglishteaching/" },{ "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },{ "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },{ "title": "From Training to Learning: Social and Informal, Learner-Centric Workplace Development", "url": "https://practi.city/articles/2026-4-1-fromtrainingtolearningsocialandinfo/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "Hydra Suite Immersive Training for Missing Person Investigations in a Police Sciences Department", "url": "https://practi.city/articles/2026-4-1-hydrasuiteimmersivetrainingformissi/" },{ "title": "Immersive Poverty Simulation in Undergraduate Nursing and Nutrition Education (School of Nursing and Health Sciences)", "url": "https://practi.city/articles/2026-4-1-immersivepovertysimulationinundergr/" },{ "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" },{ "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "Empowerment", "url": "https://practi.city/articles/2026-4-1-poemsimulatedworkplace/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "Service and Experiential Learning at Loyola University Chicago (Loyola University Chicago)", "url": "https://practi.city/articles/2026-4-1-serviceandexperientiallearningatloy/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "Simulation to Support Adult Learners: Theoretical Foundations and Practice", "url": "https://practi.city/articles/2026-4-1-simulationtosupportadultlearnersthe/" },{ "title": "Situated Learning and Communities of Practice: Insights from Etienne Wenger", "url": "https://practi.city/articles/2026-4-1-situatedlearningandcommunitiesofpra/" },{ "title": "Student Internship Narratives in Liberal Arts: Bennett-Guzman, Shah, and Abdi at the University of Minnesota", "url": "https://practi.city/articles/2026-4-1-studentinternshipnarrativesinlibera/" },{ "title": "Student-Run Simulated Workplace: Experiential Learning and Workforce Preparation in High School", "url": "https://practi.city/articles/2026-4-1-studentrunsimulatedworkplaceexperie/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },{ "title": "Top Tips for Designing and Facilitating Classroom Simulations", "url": "https://practi.city/articles/2026-4-1-toptipsfordesigningandfacilitatingc/" },{ "title": "Veronica Kitchen on Teaching World Politics Through Simulations and Games", "url": "https://practi.city/articles/2026-4-1-veronicakitchenonteachingworldpolit/" },{ "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" },{ "title": "Immersive In-Room Simulations for Enterprise IT Service Management Maturity", "url": "https://practi.city/articles/2026-4-3-immersiveinroomsimulationsforenterp/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" }
+    ],
+    "solutions": [
+      { "title": "Bridge Command", "url": "https://practi.city/solutions/bridgecommand/" },{ "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },{ "title": "Open Source Physics (OSP)", "url": "https://practi.city/solutions/opensourcephysics/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Aerospace",
+    "slug": "aerospace",
+    "url": "https://practi.city/tags/aerospace/",
+    "count": 12,
+    "counts": {
+      "posts": 0,
+      "articles": 4,
+      "solutions": 5,
+      "locations": 3,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" },{ "title": "Immersive Cabin Crew Training at Emirates: Simulation-Driven Safety and Service", "url": "https://practi.city/articles/2026-4-1-immersivecabincrewtrainingatemirate/" },{ "title": "Inside Air Canada's Flight Attendant Training Program at the Montreal Centre", "url": "https://practi.city/articles/2026-4-1-insideaircanadasflightattendanttrai/" },{ "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" }
+    ],
+    "solutions": [
+      { "title": "FlightGear", "url": "https://practi.city/solutions/flightgear/" },{ "title": "OpenRocket", "url": "https://practi.city/solutions/openrocket/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" },{ "title": "PROJECT AIRSIM", "url": "https://practi.city/solutions/project-airsim/" }
+    ],
+    "locations": [
+      { "title": "Artwapt", "url": "https://practi.city/locations/artwapt/" },{ "title": "Artwatc", "url": "https://practi.city/locations/artwatc/" },{ "title": "Rasmussen", "url": "https://practi.city/locations/rasmussen/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "AI",
+    "slug": "ai",
+    "url": "https://practi.city/tags/ai/",
+    "count": 4,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 3,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "MILES: A Virtual Human Platform for Teaching Motivational Interviewing (USC Institute for Creative Technologies & School of Social Work)", "url": "https://practi.city/articles/2026-4-1-milesavirtualhumanplatformforteachi/" }
+    ],
+    "solutions": [
+      { "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },{ "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Assessment",
+    "slug": "assessment",
+    "url": "https://practi.city/tags/assessment/",
+    "count": 9,
+    "counts": {
+      "posts": 0,
+      "articles": 9,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Advocating experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos1/" },{ "title": "Mock Conference - 25/10/16 - Transport in London", "url": "https://practi.city/articles/2026-4-1-londonmetunimockconf/" },{ "title": "A Stepwise Framework for Designing Educational Simulations", "url": "https://practi.city/articles/2026-4-1-astepwiseframeworkfordesigningeduca/" },{ "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },{ "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" },{ "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },{ "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" },{ "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" },{ "title": "Defining and promoting Experiential Learning : from citations to a single tagline, from Kolb to Yoda", "url": "https://practi.city/articles/2026-6-1-aristotleandyoda/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Business-Administration",
+    "slug": "business-administration",
+    "url": "https://practi.city/tags/business-administration/",
+    "count": 11,
+    "counts": {
+      "posts": 0,
+      "articles": 8,
+      "solutions": 2,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "HELVARTIS – 20 years of hands-on training", "url": "https://practi.city/articles/2026-3-10-helvartis/" },{ "title": "Implementation of Students’ Experiential English Learning through Technology: Case Study", "url": "https://practi.city/articles/2026-4-1-explearningenglishteaching/" },{ "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" },{ "title": "Student-Run Simulated Workplace: Experiential Learning and Workforce Preparation in High School", "url": "https://practi.city/articles/2026-4-1-studentrunsimulatedworkplaceexperie/" },{ "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" }
+    ],
+    "solutions": [
+      { "title": "Insight Maker", "url": "https://practi.city/solutions/insightmaker/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" }
+    ],
+    "locations": [
+      { "title": "Wbusc", "url": "https://practi.city/locations/wbusc/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "C#",
+    "slug": "c",
+    "url": "https://practi.city/tags/c/",
+    "count": 2,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 2,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" },{ "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "C++",
+    "slug": "c",
+    "url": "https://practi.city/tags/c/",
+    "count": 21,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 21,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "Cantera", "url": "https://practi.city/solutions/cantera/" },{ "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "FlightGear", "url": "https://practi.city/solutions/flightgear/" },{ "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },{ "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "HELICS", "url": "https://practi.city/solutions/helics/" },{ "title": "MFEM", "url": "https://practi.city/solutions/mfem/" },{ "title": "NS-3", "url": "https://practi.city/solutions/ns3/" },{ "title": "OMNeT++", "url": "https://practi.city/solutions/omnet/" },{ "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },{ "title": "OpenParEM", "url": "https://practi.city/solutions/openparem/" },{ "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" },{ "title": "Overte", "url": "https://practi.city/solutions/overte/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" },{ "title": "QBlade", "url": "https://practi.city/solutions/qblade/" },{ "title": "QGIS", "url": "https://practi.city/solutions/qgis/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" },{ "title": "Webots", "url": "https://practi.city/solutions/webots/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "CAD/CAM",
+    "slug": "cad-cam",
+    "url": "https://practi.city/tags/cad-cam/",
+    "count": 5,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 5,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "CAMotics", "url": "https://practi.city/solutions/camotics/" },{ "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },{ "title": "ChiliPeppr", "url": "https://practi.city/solutions/chilipeppr/" },{ "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "SVGnest", "url": "https://practi.city/solutions/svgnest/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Chemistry",
+    "slug": "chemistry",
+    "url": "https://practi.city/tags/chemistry/",
+    "count": 6,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 3,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" }
+    ],
+    "solutions": [
+      { "title": "ASALI", "url": "https://practi.city/solutions/asali/" },{ "title": "Cantera", "url": "https://practi.city/solutions/cantera/" },{ "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" }
+    ],
+    "locations": [
+      { "title": "Kemsym", "url": "https://practi.city/locations/kemsym/" },{ "title": "Murphy", "url": "https://practi.city/locations/murphy/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Cloud-Computing",
+    "slug": "cloud-computing",
+    "url": "https://practi.city/tags/cloud-computing/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "Insight Maker", "url": "https://practi.city/solutions/insightmaker/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "CNC",
+    "slug": "cnc",
+    "url": "https://practi.city/tags/cnc/",
+    "count": 6,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 5,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" }
+    ],
+    "solutions": [
+      { "title": "CAMotics", "url": "https://practi.city/solutions/camotics/" },{ "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },{ "title": "ChiliPeppr", "url": "https://practi.city/solutions/chilipeppr/" },{ "title": "SVGnest", "url": "https://practi.city/solutions/svgnest/" },{ "title": "KIRI:MOTO", "url": "https://practi.city/solutions/kiri-moto/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Communication",
+    "slug": "communication",
+    "url": "https://practi.city/tags/communication/",
+    "count": 19,
+    "counts": {
+      "posts": 0,
+      "articles": 18,
+      "solutions": 0,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Mock Conference - 25/10/16 - Transport in London", "url": "https://practi.city/articles/2026-4-1-londonmetunimockconf/" },{ "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },{ "title": "Experiential Learning in the College of Arts and Sciences: The Dean's Summer Fellowship at the University of Dayton", "url": "https://practi.city/articles/2026-4-1-experientiallearninginthecollegeofa/" },{ "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },{ "title": "Implementation of Students’ Experiential English Learning through Technology: Case Study", "url": "https://practi.city/articles/2026-4-1-explearningenglishteaching/" },{ "title": "Full-Scale Active Shooter Response Drill at Fargo’s Davies High School — Report by Amy Unruh (WDAY 6 News)", "url": "https://practi.city/articles/2026-4-1-fullscaleactiveshooterresponsedrill/" },{ "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },{ "title": "Sequential Simulation: Reenacting Patient Journeys to Engage Stakeholders in Healthcare", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationreenactingpatie/" },{ "title": "Service and Experiential Learning at Loyola University Chicago (Loyola University Chicago)", "url": "https://practi.city/articles/2026-4-1-serviceandexperientiallearningatloy/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },{ "title": "Simulation-Based Training for Delivering Bad News in Medicine (Dr. Satchford)", "url": "https://practi.city/articles/2026-4-1-simulationbasedtrainingfordeliverin/" },{ "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" },{ "title": "Student Internship Narratives in Liberal Arts: Bennett-Guzman, Shah, and Abdi at the University of Minnesota", "url": "https://practi.city/articles/2026-4-1-studentinternshipnarrativesinlibera/" },{ "title": "The Rehearsal Trailer by Nathan Fielder", "url": "https://practi.city/articles/2026-4-1-therehearsaltrailerbynathanfielder/" },{ "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" },{ "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" },{ "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Debrief", "url": "https://practi.city/locations/debrief/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Community",
+    "slug": "community",
+    "url": "https://practi.city/tags/community/",
+    "count": 7,
+    "counts": {
+      "posts": 3,
+      "articles": 1,
+      "solutions": 0,
+      "locations": 0,
+      "events": 3
+    },
+    "posts": [
+      { "title": "A list of simulation open source software to be added (05/2026)", "url": "https://practi.city/list-simulation-software/" },{ "title": "A list of simulation open source software to be added (03/2026)", "url": "https://practi.city/Sim-Software-to-be-added/" },{ "title": "Your contributions are welcomed !", "url": "https://practi.city/Firstnews/" }
+    ],
+    "articles": [
+      { "title": "Defining and promoting Experiential Learning : from citations to a single tagline, from Kolb to Yoda", "url": "https://practi.city/articles/2026-6-1-aristotleandyoda/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "ASCEND: Growing Community, Elevating Practice - 54th Annual International Experiential Education Conference", "url": "https://practi.city/events/2026-6-3-ascend54thannualinternationalconference/" },{ "title": "PEN Worldwide International Training Conference (Online)", "url": "https://practi.city/events/2026-6-3-europenworldconference/" },{ "title": "2026 SEE Annual Conference", "url": "https://practi.city/events/2026-6-3-seeannualconference/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Conflict-Resolution",
+    "slug": "conflict-resolution",
+    "url": "https://practi.city/tags/conflict-resolution/",
+    "count": 9,
+    "counts": {
+      "posts": 0,
+      "articles": 9,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },{ "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },{ "title": "Inaugural ICC Mediation Asia-Pacific Competition Final: Remarks by James Pearson (ACCI) and Live Simulated Commercial Mediation", "url": "https://practi.city/articles/2026-4-1-inauguraliccmediationasiapacificcom/" },{ "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },{ "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "The Rehearsal Trailer by Nathan Fielder", "url": "https://practi.city/articles/2026-4-1-therehearsaltrailerbynathanfielder/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Construction",
+    "slug": "construction",
+    "url": "https://practi.city/tags/construction/",
+    "count": 5,
+    "counts": {
+      "posts": 0,
+      "articles": 4,
+      "solutions": 0,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Learn by doing at the Building Leadership Simulation Centre", "url": "https://practi.city/articles/2026-3-10-blscconstructionsitesimulator/" },{ "title": "Interactive Simulation-Based Training for Australia's Construction Sector: The Building Leadership Simulation Center", "url": "https://practi.city/articles/2026-4-1-interactivesimulationbasedtrainingf/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Steelrise", "url": "https://practi.city/locations/steelrise/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Corporate-Training",
+    "slug": "corporate-training",
+    "url": "https://practi.city/tags/corporate-training/",
+    "count": 29,
+    "counts": {
+      "posts": 0,
+      "articles": 28,
+      "solutions": 0,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Learn by doing at the Building Leadership Simulation Centre", "url": "https://practi.city/articles/2026-3-10-blscconstructionsitesimulator/" },{ "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },{ "title": "ForReal Training Simulation Exercise", "url": "https://practi.city/articles/2026-3-10-forrealuk/" },{ "title": "HELVARTIS – 20 years of hands-on training", "url": "https://practi.city/articles/2026-3-10-helvartis/" },{ "title": "Advocating experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos1/" },{ "title": "Augmented Reality for Welding Training: Miller Electric's Augmented Arc", "url": "https://practi.city/articles/2026-4-1-augmentedrealityforweldingtrainingm/" },{ "title": "Blended Learning Simulation in the Classroom: Building Decision-Making Capacity (Ken, NexLearn Webinar)", "url": "https://practi.city/articles/2026-4-1-blendedlearningsimulationintheclass/" },{ "title": "Bridging the Graduate-to-Work Gap: Like Literally's Model for Early-Career Training, Manager Enablement, and Peer Video Learning", "url": "https://practi.city/articles/2026-4-1-bridgingthegraduatetoworkgaplikelit/" },{ "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },{ "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },{ "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" },{ "title": "From Training to Learning: Social and Informal, Learner-Centric Workplace Development", "url": "https://practi.city/articles/2026-4-1-fromtrainingtolearningsocialandinfo/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" },{ "title": "Immersive Cabin Crew Training at Emirates: Simulation-Driven Safety and Service", "url": "https://practi.city/articles/2026-4-1-immersivecabincrewtrainingatemirate/" },{ "title": "Immersive Enterprise IT Simulations for Service Management Maturity", "url": "https://practi.city/articles/2026-4-1-immersiveenterpriseitsimulationsfor/" },{ "title": "Inside Air Canada's Flight Attendant Training Program at the Montreal Centre", "url": "https://practi.city/articles/2026-4-1-insideaircanadasflightattendanttrai/" },{ "title": "Interactive Simulation-Based Training for Australia's Construction Sector: The Building Leadership Simulation Center", "url": "https://practi.city/articles/2026-4-1-interactivesimulationbasedtrainingf/" },{ "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },{ "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" },{ "title": "Simulation-Based Learning for Enterprise IT Service Management", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforenterpris/" },{ "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" },{ "title": "Immersive In-Room Simulations for Enterprise IT Service Management Maturity", "url": "https://practi.city/articles/2026-4-3-immersiveinroomsimulationsforenterp/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Finsim", "url": "https://practi.city/locations/finsim/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Creativity",
+    "slug": "creativity",
+    "url": "https://practi.city/tags/creativity/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Praxis", "url": "https://practi.city/locations/praxis/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Criminal-Justice",
+    "slug": "criminal-justice",
+    "url": "https://practi.city/tags/criminal-justice/",
+    "count": 11,
+    "counts": {
+      "posts": 0,
+      "articles": 8,
+      "solutions": 0,
+      "locations": 3,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "A Modular Law-Enforcement Training Village: Design, Scenarios, and Preparedness", "url": "https://practi.city/articles/2026-4-1-amodularlawenforcementtrainingvilla/" },{ "title": "A Scenario-Based Police Training Village in Singapore: Design, Resources, and Outcomes", "url": "https://practi.city/articles/2026-4-1-ascenariobasedpolicetrainingvillage/" },{ "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" },{ "title": "Hydra Suite Immersive Training for Missing Person Investigations in a Police Sciences Department", "url": "https://practi.city/articles/2026-4-1-hydrasuiteimmersivetrainingformissi/" },{ "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" },{ "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "13thfl", "url": "https://practi.city/locations/13thfl/" },{ "title": "Policest", "url": "https://practi.city/locations/policest/" },{ "title": "Smogside", "url": "https://practi.city/locations/smogside/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Crisis-Management",
+    "slug": "crisis-management",
+    "url": "https://practi.city/tags/crisis-management/",
+    "count": 17,
+    "counts": {
+      "posts": 0,
+      "articles": 15,
+      "solutions": 0,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ADC Well Control Simulation | Mastering Control with Simulator", "url": "https://practi.city/articles/2026-3-10-adcwellcontrolsimulation/" },{ "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },{ "title": "Crowd Management Simulation : reaching the edge of what can be possibly simulated ?", "url": "https://practi.city/articles/2026-4-1-crowdmgtpolice/" },{ "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },{ "title": "Full-Scale Active Shooter Response Drill at Fargo’s Davies High School — Report by Amy Unruh (WDAY 6 News)", "url": "https://practi.city/articles/2026-4-1-fullscaleactiveshooterresponsedrill/" },{ "title": "Georgetown Law’s National Security Crisis Simulation: Integrating Law and Policy", "url": "https://practi.city/articles/2026-4-1-georgetownlawsnationalsecuritycrisi/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "Preparing a U.S. Pediatric Hospital for a Potential Ebola Patient: A Simulation-Based Readiness Exercise", "url": "https://practi.city/articles/2026-4-1-preparingauspediatrichospitalforapo/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" },{ "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Murphy", "url": "https://practi.city/locations/murphy/" },{ "title": "Policest", "url": "https://practi.city/locations/policest/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Curriculum-Design",
+    "slug": "curriculum-design",
+    "url": "https://practi.city/tags/curriculum-design/",
+    "count": 24,
+    "counts": {
+      "posts": 0,
+      "articles": 21,
+      "solutions": 1,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Learning by doing and not teaching :)", "url": "https://practi.city/articles/2026-3-10-learningbydoingshortmovie/" },{ "title": "A Stepwise Framework for Designing Educational Simulations", "url": "https://practi.city/articles/2026-4-1-astepwiseframeworkfordesigningeduca/" },{ "title": "Blended Learning Simulation in the Classroom: Building Decision-Making Capacity (Ken, NexLearn Webinar)", "url": "https://practi.city/articles/2026-4-1-blendedlearningsimulationintheclass/" },{ "title": "Bridging the Graduate-to-Work Gap: Like Literally's Model for Early-Career Training, Manager Enablement, and Peer Video Learning", "url": "https://practi.city/articles/2026-4-1-bridgingthegraduatetoworkgaplikelit/" },{ "title": "Design and Implementation of a Hands-On Fire Protection Training Center — Randy Corson, CORSON Fire & Security", "url": "https://practi.city/articles/2026-4-1-designandimplementationofahandsonfi/" },{ "title": "Designing an Enterprise-wide Healthcare Simulation Program: Planning, Debriefing, and Interprofessional Collaboration", "url": "https://practi.city/articles/2026-4-1-designinganenterprisewidehealthcare/" },{ "title": "Experiential Learning in the College of Arts and Sciences: The Dean's Summer Fellowship at the University of Dayton", "url": "https://practi.city/articles/2026-4-1-experientiallearninginthecollegeofa/" },{ "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },{ "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" },{ "title": "Implementation of Students’ Experiential English Learning through Technology: Case Study", "url": "https://practi.city/articles/2026-4-1-explearningenglishteaching/" },{ "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" },{ "title": "From Training to Learning: Social and Informal, Learner-Centric Workplace Development", "url": "https://practi.city/articles/2026-4-1-fromtrainingtolearningsocialandinfo/" },{ "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "Service and Experiential Learning at Loyola University Chicago (Loyola University Chicago)", "url": "https://practi.city/articles/2026-4-1-serviceandexperientiallearningatloy/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "Simulation to Support Adult Learners: Theoretical Foundations and Practice", "url": "https://practi.city/articles/2026-4-1-simulationtosupportadultlearnersthe/" },{ "title": "Situated Learning and Communities of Practice: Insights from Etienne Wenger", "url": "https://practi.city/articles/2026-4-1-situatedlearningandcommunitiesofpra/" },{ "title": "Top Tips for Designing and Facilitating Classroom Simulations", "url": "https://practi.city/articles/2026-4-1-toptipsfordesigningandfacilitatingc/" },{ "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" }
+    ],
+    "solutions": [
+      { "title": "Open Source Physics (OSP)", "url": "https://practi.city/solutions/opensourcephysics/" }
+    ],
+    "locations": [
+      { "title": "Kolblib", "url": "https://practi.city/locations/kolblib/" },{ "title": "Truman", "url": "https://practi.city/locations/truman/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Customer-Service",
+    "slug": "customer-service",
+    "url": "https://practi.city/tags/customer-service/",
+    "count": 4,
+    "counts": {
+      "posts": 0,
+      "articles": 4,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },{ "title": "Immersive Cabin Crew Training at Emirates: Simulation-Driven Safety and Service", "url": "https://practi.city/articles/2026-4-1-immersivecabincrewtrainingatemirate/" },{ "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },{ "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Data-Analytics",
+    "slug": "data-analytics",
+    "url": "https://practi.city/tags/data-analytics/",
+    "count": 10,
+    "counts": {
+      "posts": 0,
+      "articles": 2,
+      "solutions": 8,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },{ "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" }
+    ],
+    "solutions": [
+      { "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "Kepler.gl", "url": "https://practi.city/solutions/kepler-gl/" },{ "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" },{ "title": "QGIS", "url": "https://practi.city/solutions/qgis/" },{ "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" },{ "title": "SIREN", "url": "https://practi.city/solutions/siren/" },{ "title": "SimSEE", "url": "https://practi.city/solutions/simsee/" },{ "title": "Snap4City", "url": "https://practi.city/solutions/snap4city/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Debriefing",
+    "slug": "debriefing",
+    "url": "https://practi.city/tags/debriefing/",
+    "count": 4,
+    "counts": {
+      "posts": 0,
+      "articles": 4,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },{ "title": "Designing an Enterprise-wide Healthcare Simulation Program: Planning, Debriefing, and Interprofessional Collaboration", "url": "https://practi.city/articles/2026-4-1-designinganenterprisewidehealthcare/" },{ "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" },{ "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Decision-Makeing",
+    "slug": "decision-makeing",
+    "url": "https://practi.city/tags/decision-makeing/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Decision-Making",
+    "slug": "decision-making",
+    "url": "https://practi.city/tags/decision-making/",
+    "count": 16,
+    "counts": {
+      "posts": 0,
+      "articles": 11,
+      "solutions": 5,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Ten-Year Forecast 2014: Global Simulation Corps", "url": "https://practi.city/articles/2026-3-10-globalsimulationcorp/" },{ "title": "A Scenario-Based Police Training Village in Singapore: Design, Resources, and Outcomes", "url": "https://practi.city/articles/2026-4-1-ascenariobasedpolicetrainingvillage/" },{ "title": "Cutting the Budget: A Classroom Simulation of Federal Spending Trade-offs", "url": "https://practi.city/articles/2026-4-1-cuttingthebudgetaclassroomsimulatio/" },{ "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "The Rehearsal Trailer by Nathan Fielder", "url": "https://practi.city/articles/2026-4-1-therehearsaltrailerbynathanfielder/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" }
+    ],
+    "solutions": [
+      { "title": "Insight Maker", "url": "https://practi.city/solutions/insightmaker/" },{ "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },{ "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" },{ "title": "SIREN", "url": "https://practi.city/solutions/siren/" },{ "title": "SimSEE", "url": "https://practi.city/solutions/simsee/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Delphi",
+    "slug": "delphi",
+    "url": "https://practi.city/tags/delphi/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "OpenDSS", "url": "https://practi.city/solutions/opendss/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Digital-Twin",
+    "slug": "digital-twin",
+    "url": "https://practi.city/tags/digital-twin/",
+    "count": 10,
+    "counts": {
+      "posts": 0,
+      "articles": 2,
+      "solutions": 8,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" }
+    ],
+    "solutions": [
+      { "title": "Citybound", "url": "https://practi.city/solutions/citybound/" },{ "title": "HELICS", "url": "https://practi.city/solutions/helics/" },{ "title": "Mosaik", "url": "https://practi.city/solutions/mosaik/" },{ "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },{ "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" },{ "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Economics",
+    "slug": "economics",
+    "url": "https://practi.city/tags/economics/",
+    "count": 10,
+    "counts": {
+      "posts": 0,
+      "articles": 4,
+      "solutions": 6,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Ten-Year Forecast 2014: Global Simulation Corps", "url": "https://practi.city/articles/2026-3-10-globalsimulationcorp/" },{ "title": "HELVARTIS – 20 years of hands-on training", "url": "https://practi.city/articles/2026-3-10-helvartis/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" }
+    ],
+    "solutions": [
+      { "title": "BioSTEAM", "url": "https://practi.city/solutions/biosteam/" },{ "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },{ "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" },{ "title": "SIREN", "url": "https://practi.city/solutions/siren/" },{ "title": "Sfctools", "url": "https://practi.city/solutions/sfctools/" },{ "title": "SimSEE", "url": "https://practi.city/solutions/simsee/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Emergency-Response",
+    "slug": "emergency-response",
+    "url": "https://practi.city/tags/emergency-response/",
+    "count": 25,
+    "counts": {
+      "posts": 0,
+      "articles": 22,
+      "solutions": 0,
+      "locations": 3,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ADC Well Control Simulation | Mastering Control with Simulator", "url": "https://practi.city/articles/2026-3-10-adcwellcontrolsimulation/" },{ "title": "ERBXSIM simulation Real-World EMT Immersive Training", "url": "https://practi.city/articles/2026-4-1-erbxsimambulancesim/" },{ "title": "A Scenario-Based Police Training Village in Singapore: Design, Resources, and Outcomes", "url": "https://practi.city/articles/2026-4-1-ascenariobasedpolicetrainingvillage/" },{ "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },{ "title": "Crowd Management Simulation : reaching the edge of what can be possibly simulated ?", "url": "https://practi.city/articles/2026-4-1-crowdmgtpolice/" },{ "title": "Design and Implementation of a Hands-On Fire Protection Training Center — Randy Corson, CORSON Fire & Security", "url": "https://practi.city/articles/2026-4-1-designandimplementationofahandsonfi/" },{ "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "Experiential Earthquake Training: Kobe 1995 Simulation and Predicted Hanshin Scenario", "url": "https://practi.city/articles/2026-4-1-experientialearthquaketrainingkobe1/" },{ "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },{ "title": "Full-Scale Active Shooter Response Drill at Fargo’s Davies High School — Report by Amy Unruh (WDAY 6 News)", "url": "https://practi.city/articles/2026-4-1-fullscaleactiveshooterresponsedrill/" },{ "title": "Immersive Cabin Crew Training at Emirates: Simulation-Driven Safety and Service", "url": "https://practi.city/articles/2026-4-1-immersivecabincrewtrainingatemirate/" },{ "title": "Inside Air Canada's Flight Attendant Training Program at the Montreal Centre", "url": "https://practi.city/articles/2026-4-1-insideaircanadasflightattendanttrai/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "Real Life Trauma Simulation Training by Orlando Medical Institute", "url": "https://practi.city/articles/2026-4-1-orlandotrainingfacilities/" },{ "title": "Preparing a U.S. Pediatric Hospital for a Potential Ebola Patient: A Simulation-Based Readiness Exercise", "url": "https://practi.city/articles/2026-4-1-preparingauspediatrichospitalforapo/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },{ "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" },{ "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" },{ "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" },{ "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Dghosp", "url": "https://practi.city/locations/dghosp/" },{ "title": "Firest", "url": "https://practi.city/locations/firest/" },{ "title": "Murphy", "url": "https://practi.city/locations/murphy/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Energy",
+    "slug": "energy",
+    "url": "https://practi.city/tags/energy/",
+    "count": 15,
+    "counts": {
+      "posts": 0,
+      "articles": 3,
+      "solutions": 10,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ADC Well Control Simulation | Mastering Control with Simulator", "url": "https://practi.city/articles/2026-3-10-adcwellcontrolsimulation/" },{ "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" }
+    ],
+    "solutions": [
+      { "title": "BioSTEAM", "url": "https://practi.city/solutions/biosteam/" },{ "title": "Cantera", "url": "https://practi.city/solutions/cantera/" },{ "title": "HELICS", "url": "https://practi.city/solutions/helics/" },{ "title": "Mosaik", "url": "https://practi.city/solutions/mosaik/" },{ "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },{ "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" },{ "title": "OpenDSS", "url": "https://practi.city/solutions/opendss/" },{ "title": "QBlade", "url": "https://practi.city/solutions/qblade/" },{ "title": "SIREN", "url": "https://practi.city/solutions/siren/" },{ "title": "SimSEE", "url": "https://practi.city/solutions/simsee/" }
+    ],
+    "locations": [
+      { "title": "Derrick", "url": "https://practi.city/locations/derrick/" },{ "title": "Homernpp", "url": "https://practi.city/locations/homernpp/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Event",
+    "slug": "event",
+    "url": "https://practi.city/tags/event/",
+    "count": 3,
+    "counts": {
+      "posts": 0,
+      "articles": 3,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Mock Conference - 25/10/16 - Transport in London", "url": "https://practi.city/articles/2026-4-1-londonmetunimockconf/" },{ "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Experiential-Education",
+    "slug": "experiential-education",
+    "url": "https://practi.city/tags/experiential-education/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 1
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "ASCEND: Growing Community, Elevating Practice - 54th Annual International Experiential Education Conference", "url": "https://practi.city/events/2026-6-3-ascend54thannualinternationalconference/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Experiential-Learning",
+    "slug": "experiential-learning",
+    "url": "https://practi.city/tags/experiential-learning/",
+    "count": 84,
+    "counts": {
+      "posts": 0,
+      "articles": 75,
+      "solutions": 4,
+      "locations": 2,
+      "events": 3
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },{ "title": "ForReal Training Simulation Exercise", "url": "https://practi.city/articles/2026-3-10-forrealuk/" },{ "title": "Learning by doing and not teaching :)", "url": "https://practi.city/articles/2026-3-10-learningbydoingshortmovie/" },{ "title": "Advocating experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos1/" },{ "title": "Running experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos2/" },{ "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" },{ "title": "A Modular Law-Enforcement Training Village: Design, Scenarios, and Preparedness", "url": "https://practi.city/articles/2026-4-1-amodularlawenforcementtrainingvilla/" },{ "title": "A Stepwise Framework for Designing Educational Simulations", "url": "https://practi.city/articles/2026-4-1-astepwiseframeworkfordesigningeduca/" },{ "title": "A Student-Led Simulation of the UNFCCC Paris Climate Negotiations (COP21)", "url": "https://practi.city/articles/2026-4-1-astudentledsimulationoftheunfcccpar/" },{ "title": "Augmented Reality for Welding Training: Miller Electric's Augmented Arc", "url": "https://practi.city/articles/2026-4-1-augmentedrealityforweldingtrainingm/" },{ "title": "Blended Learning Simulation in the Classroom: Building Decision-Making Capacity (Ken, NexLearn Webinar)", "url": "https://practi.city/articles/2026-4-1-blendedlearningsimulationintheclass/" },{ "title": "Bridging the Graduate-to-Work Gap: Like Literally's Model for Early-Career Training, Manager Enablement, and Peer Video Learning", "url": "https://practi.city/articles/2026-4-1-bridgingthegraduatetoworkgaplikelit/" },{ "title": "Crowd Management Simulation : reaching the edge of what can be possibly simulated ?", "url": "https://practi.city/articles/2026-4-1-crowdmgtpolice/" },{ "title": "Cutting the Budget: A Classroom Simulation of Federal Spending Trade-offs", "url": "https://practi.city/articles/2026-4-1-cuttingthebudgetaclassroomsimulatio/" },{ "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },{ "title": "Design and Implementation of a Hands-On Fire Protection Training Center — Randy Corson, CORSON Fire & Security", "url": "https://practi.city/articles/2026-4-1-designandimplementationofahandsonfi/" },{ "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },{ "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },{ "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" },{ "title": "Employment Tribunal Simulation: Bulldog v Cumber Futures on Political Expression and Fair Dismissal", "url": "https://practi.city/articles/2026-4-1-employmenttribunalsimulationbulldog/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },{ "title": "Experiential Earthquake Training: Kobe 1995 Simulation and Predicted Hanshin Scenario", "url": "https://practi.city/articles/2026-4-1-experientialearthquaketrainingkobe1/" },{ "title": "Experiential Learning in the College of Arts and Sciences: The Dean's Summer Fellowship at the University of Dayton", "url": "https://practi.city/articles/2026-4-1-experientiallearninginthecollegeofa/" },{ "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },{ "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" },{ "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "Implementation of Students’ Experiential English Learning through Technology: Case Study", "url": "https://practi.city/articles/2026-4-1-explearningenglishteaching/" },{ "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" },{ "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },{ "title": "From Training to Learning: Social and Informal, Learner-Centric Workplace Development", "url": "https://practi.city/articles/2026-4-1-fromtrainingtolearningsocialandinfo/" },{ "title": "Georgetown Law’s National Security Crisis Simulation: Integrating Law and Policy", "url": "https://practi.city/articles/2026-4-1-georgetownlawsnationalsecuritycrisi/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "Immersive Enterprise IT Simulations for Service Management Maturity", "url": "https://practi.city/articles/2026-4-1-immersiveenterpriseitsimulationsfor/" },{ "title": "Immersive Poverty Simulation in Undergraduate Nursing and Nutrition Education (School of Nursing and Health Sciences)", "url": "https://practi.city/articles/2026-4-1-immersivepovertysimulationinundergr/" },{ "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },{ "title": "Inaugural ICC Mediation Asia-Pacific Competition Final: Remarks by James Pearson (ACCI) and Live Simulated Commercial Mediation", "url": "https://practi.city/articles/2026-4-1-inauguraliccmediationasiapacificcom/" },{ "title": "Inside Air Canada's Flight Attendant Training Program at the Montreal Centre", "url": "https://practi.city/articles/2026-4-1-insideaircanadasflightattendanttrai/" },{ "title": "Interactive Simulation-Based Training for Australia's Construction Sector: The Building Leadership Simulation Center", "url": "https://practi.city/articles/2026-4-1-interactivesimulationbasedtrainingf/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "MILES: A Virtual Human Platform for Teaching Motivational Interviewing (USC Institute for Creative Technologies & School of Social Work)", "url": "https://practi.city/articles/2026-4-1-milesavirtualhumanplatformforteachi/" },{ "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" },{ "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },{ "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "Empowerment", "url": "https://practi.city/articles/2026-4-1-poemsimulatedworkplace/" },{ "title": "Reducing Medical Anxiety in Preschoolers Through Hospital Simulation Workshops in Northern Portugal", "url": "https://practi.city/articles/2026-4-1-reducingmedicalanxietyinpreschooler/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" },{ "title": "Sequential Simulation of Healthcare Pathways at Imperial College London", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationofhealthcarepat/" },{ "title": "Sequential Simulation: Reenacting Patient Journeys to Engage Stakeholders in Healthcare", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationreenactingpatie/" },{ "title": "Service and Experiential Learning at Loyola University Chicago (Loyola University Chicago)", "url": "https://practi.city/articles/2026-4-1-serviceandexperientiallearningatloy/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" },{ "title": "Simulation-Based Learning for Enterprise IT Service Management", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforenterpris/" },{ "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },{ "title": "Simulation-Based Training for Delivering Bad News in Medicine (Dr. Satchford)", "url": "https://practi.city/articles/2026-4-1-simulationbasedtrainingfordeliverin/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "Simulation to Support Adult Learners: Theoretical Foundations and Practice", "url": "https://practi.city/articles/2026-4-1-simulationtosupportadultlearnersthe/" },{ "title": "Situated Learning and Communities of Practice: Insights from Etienne Wenger", "url": "https://practi.city/articles/2026-4-1-situatedlearningandcommunitiesofpra/" },{ "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" },{ "title": "Student Internship Narratives in Liberal Arts: Bennett-Guzman, Shah, and Abdi at the University of Minnesota", "url": "https://practi.city/articles/2026-4-1-studentinternshipnarrativesinlibera/" },{ "title": "Student-Run Simulated Workplace: Experiential Learning and Workforce Preparation in High School", "url": "https://practi.city/articles/2026-4-1-studentrunsimulatedworkplaceexperie/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },{ "title": "Top Tips for Designing and Facilitating Classroom Simulations", "url": "https://practi.city/articles/2026-4-1-toptipsfordesigningandfacilitatingc/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" },{ "title": "Veronica Kitchen on Teaching World Politics Through Simulations and Games", "url": "https://practi.city/articles/2026-4-1-veronicakitchenonteachingworldpolit/" },{ "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" },{ "title": "Immersive In-Room Simulations for Enterprise IT Service Management Maturity", "url": "https://practi.city/articles/2026-4-3-immersiveinroomsimulationsforenterp/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" },{ "title": "Defining and promoting Experiential Learning : from citations to a single tagline, from Kolb to Yoda", "url": "https://practi.city/articles/2026-6-1-aristotleandyoda/" }
+    ],
+    "solutions": [
+      { "title": "Bridge Command", "url": "https://practi.city/solutions/bridgecommand/" },{ "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },{ "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" }
+    ],
+    "locations": [
+      { "title": "Dewey", "url": "https://practi.city/locations/dewey/" },{ "title": "Kolblib", "url": "https://practi.city/locations/kolblib/" }
+    ],
+    "events": [
+      { "title": "PEN Worldwide International Training Conference (Online)", "url": "https://practi.city/events/2026-6-3-europenworldconference/" },{ "title": "FETC 2027 - Future of Education Technology Conference (CTE Pavilion)", "url": "https://practi.city/events/2026-6-3-futureeducation2027/" },{ "title": "2026 SEE Annual Conference", "url": "https://practi.city/events/2026-6-3-seeannualconference/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "FEM",
+    "slug": "fem",
+    "url": "https://practi.city/tags/fem/",
+    "count": 6,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 6,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" },{ "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },{ "title": "MFEM", "url": "https://practi.city/solutions/mfem/" },{ "title": "OpenParEM", "url": "https://practi.city/solutions/openparem/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Fluid-Dynamics",
+    "slug": "fluid-dynamics",
+    "url": "https://practi.city/tags/fluid-dynamics/",
+    "count": 11,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 11,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "ASALI", "url": "https://practi.city/solutions/asali/" },{ "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" },{ "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" },{ "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },{ "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },{ "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },{ "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" },{ "title": "QBlade", "url": "https://practi.city/solutions/qblade/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Fortran",
+    "slug": "fortran",
+    "url": "https://practi.city/tags/fortran/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Game-Based",
+    "slug": "game-based",
+    "url": "https://practi.city/tags/game-based/",
+    "count": 10,
+    "counts": {
+      "posts": 0,
+      "articles": 3,
+      "solutions": 7,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Running experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos2/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "Veronica Kitchen on Teaching World Politics Through Simulations and Games", "url": "https://practi.city/articles/2026-4-1-veronicakitchenonteachingworldpolit/" }
+    ],
+    "solutions": [
+      { "title": "Bridge Command", "url": "https://practi.city/solutions/bridgecommand/" },{ "title": "Citybound", "url": "https://practi.city/solutions/citybound/" },{ "title": "FlightGear", "url": "https://practi.city/solutions/flightgear/" },{ "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" },{ "title": "Overte", "url": "https://practi.city/solutions/overte/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Garment",
+    "slug": "garment",
+    "url": "https://practi.city/tags/garment/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "From Farm to Garment", "url": "https://practi.city/articles/2026-5-1-farm-to-garment/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "GIS",
+    "slug": "gis",
+    "url": "https://practi.city/tags/gis/",
+    "count": 4,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 4,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "Kepler.gl", "url": "https://practi.city/solutions/kepler-gl/" },{ "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" },{ "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },{ "title": "QGIS", "url": "https://practi.city/solutions/qgis/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Healthcare",
+    "slug": "healthcare",
+    "url": "https://practi.city/tags/healthcare/",
+    "count": 16,
+    "counts": {
+      "posts": 1,
+      "articles": 15,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      { "title": "Neurodiversity - A New Frontier for PractiCity", "url": "https://practi.city/Autism-Day/" }
+    ],
+    "articles": [
+      { "title": "ERBXSIM simulation Real-World EMT Immersive Training", "url": "https://practi.city/articles/2026-4-1-erbxsimambulancesim/" },{ "title": "Designing an Enterprise-wide Healthcare Simulation Program: Planning, Debriefing, and Interprofessional Collaboration", "url": "https://practi.city/articles/2026-4-1-designinganenterprisewidehealthcare/" },{ "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },{ "title": "Immersive Poverty Simulation in Undergraduate Nursing and Nutrition Education (School of Nursing and Health Sciences)", "url": "https://practi.city/articles/2026-4-1-immersivepovertysimulationinundergr/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "MILES: A Virtual Human Platform for Teaching Motivational Interviewing (USC Institute for Creative Technologies & School of Social Work)", "url": "https://practi.city/articles/2026-4-1-milesavirtualhumanplatformforteachi/" },{ "title": "Real Life Trauma Simulation Training by Orlando Medical Institute", "url": "https://practi.city/articles/2026-4-1-orlandotrainingfacilities/" },{ "title": "Patient-Specific Lifelike Medical Simulation for Safer Surgery (Peter Weinstock)", "url": "https://practi.city/articles/2026-4-1-patientspecificlifelikemedicalsimul/" },{ "title": "Preparing a U.S. Pediatric Hospital for a Potential Ebola Patient: A Simulation-Based Readiness Exercise", "url": "https://practi.city/articles/2026-4-1-preparingauspediatrichospitalforapo/" },{ "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },{ "title": "Reducing Medical Anxiety in Preschoolers Through Hospital Simulation Workshops in Northern Portugal", "url": "https://practi.city/articles/2026-4-1-reducingmedicalanxietyinpreschooler/" },{ "title": "Sequential Simulation of Healthcare Pathways at Imperial College London", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationofhealthcarepat/" },{ "title": "Sequential Simulation: Reenacting Patient Journeys to Engage Stakeholders in Healthcare", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationreenactingpatie/" },{ "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },{ "title": "Simulation-Based Training for Delivering Bad News in Medicine (Dr. Satchford)", "url": "https://practi.city/articles/2026-4-1-simulationbasedtrainingfordeliverin/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Industrial-Operations",
+    "slug": "industrial-operations",
+    "url": "https://practi.city/tags/industrial-operations/",
+    "count": 6,
+    "counts": {
+      "posts": 0,
+      "articles": 6,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },{ "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" },{ "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" },{ "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Information-Systems",
+    "slug": "information-systems",
+    "url": "https://practi.city/tags/information-systems/",
+    "count": 9,
+    "counts": {
+      "posts": 0,
+      "articles": 7,
+      "solutions": 2,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" },{ "title": "Immersive Enterprise IT Simulations for Service Management Maturity", "url": "https://practi.city/articles/2026-4-1-immersiveenterpriseitsimulationsfor/" },{ "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },{ "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" },{ "title": "Simulation-Based Learning for Enterprise IT Service Management", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforenterpris/" },{ "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" },{ "title": "Immersive In-Room Simulations for Enterprise IT Service Management Maturity", "url": "https://practi.city/articles/2026-4-3-immersiveinroomsimulationsforenterp/" }
+    ],
+    "solutions": [
+      { "title": "GNS3", "url": "https://practi.city/solutions/gns3/" },{ "title": "NS-3", "url": "https://practi.city/solutions/ns3/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Interprofessional",
+    "slug": "interprofessional",
+    "url": "https://practi.city/tags/interprofessional/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "IoT",
+    "slug": "iot",
+    "url": "https://practi.city/tags/iot/",
+    "count": 7,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 6,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" }
+    ],
+    "solutions": [
+      { "title": "CupCarbon", "url": "https://practi.city/solutions/cupcarbon/" },{ "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "Mosaik", "url": "https://practi.city/solutions/mosaik/" },{ "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },{ "title": "NS-3", "url": "https://practi.city/solutions/ns3/" },{ "title": "Snap4City", "url": "https://practi.city/solutions/snap4city/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Java",
+    "slug": "java",
+    "url": "https://practi.city/tags/java/",
+    "count": 7,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 7,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "JAAMSIM", "url": "https://practi.city/solutions/jaamsim/" },{ "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },{ "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },{ "title": "OpenRocket", "url": "https://practi.city/solutions/openrocket/" },{ "title": "Open Source Physics (OSP)", "url": "https://practi.city/solutions/opensourcephysics/" },{ "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },{ "title": "Webots", "url": "https://practi.city/solutions/webots/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Javascript",
+    "slug": "javascript",
+    "url": "https://practi.city/tags/javascript/",
+    "count": 4,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 4,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },{ "title": "Insight Maker", "url": "https://practi.city/solutions/insightmaker/" },{ "title": "Kepler.gl", "url": "https://practi.city/solutions/kepler-gl/" },{ "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "JavaScript",
+    "slug": "javascript",
+    "url": "https://practi.city/tags/javascript/",
+    "count": 3,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 3,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "Open Source Physics (OSP)", "url": "https://practi.city/solutions/opensourcephysics/" },{ "title": "Overte", "url": "https://practi.city/solutions/overte/" },{ "title": "SVGnest", "url": "https://practi.city/solutions/svgnest/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Law",
+    "slug": "law",
+    "url": "https://practi.city/tags/law/",
+    "count": 17,
+    "counts": {
+      "posts": 0,
+      "articles": 16,
+      "solutions": 0,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },{ "title": "Employment Tribunal Simulation: Bulldog v Cumber Futures on Political Expression and Fair Dismissal", "url": "https://practi.city/articles/2026-4-1-employmenttribunalsimulationbulldog/" },{ "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },{ "title": "Georgetown Law’s National Security Crisis Simulation: Integrating Law and Policy", "url": "https://practi.city/articles/2026-4-1-georgetownlawsnationalsecuritycrisi/" },{ "title": "Inaugural ICC Mediation Asia-Pacific Competition Final: Remarks by James Pearson (ACCI) and Live Simulated Commercial Mediation", "url": "https://practi.city/articles/2026-4-1-inauguraliccmediationasiapacificcom/" },{ "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" },{ "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },{ "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" },{ "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" },{ "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Court", "url": "https://practi.city/locations/court/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Lazarus",
+    "slug": "lazarus",
+    "url": "https://practi.city/tags/lazarus/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "OpenSimply", "url": "https://practi.city/solutions/opensimply/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Leadership",
+    "slug": "leadership",
+    "url": "https://practi.city/tags/leadership/",
+    "count": 7,
+    "counts": {
+      "posts": 0,
+      "articles": 7,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Learn by doing at the Building Leadership Simulation Centre", "url": "https://practi.city/articles/2026-3-10-blscconstructionsitesimulator/" },{ "title": "Ten-Year Forecast 2014: Global Simulation Corps", "url": "https://practi.city/articles/2026-3-10-globalsimulationcorp/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "Immersive Enterprise IT Simulations for Service Management Maturity", "url": "https://practi.city/articles/2026-4-1-immersiveenterpriseitsimulationsfor/" },{ "title": "Interactive Simulation-Based Training for Australia's Construction Sector: The Building Leadership Simulation Center", "url": "https://practi.city/articles/2026-4-1-interactivesimulationbasedtrainingf/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "Student Internship Narratives in Liberal Arts: Bennett-Guzman, Shah, and Abdi at the University of Minnesota", "url": "https://practi.city/articles/2026-4-1-studentinternshipnarrativesinlibera/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Logistics",
+    "slug": "logistics",
+    "url": "https://practi.city/tags/logistics/",
+    "count": 6,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 5,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" }
+    ],
+    "solutions": [
+      { "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "JAAMSIM", "url": "https://practi.city/solutions/jaamsim/" },{ "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" },{ "title": "OpenSimply", "url": "https://practi.city/solutions/opensimply/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Manufacturing",
+    "slug": "manufacturing",
+    "url": "https://practi.city/tags/manufacturing/",
+    "count": 8,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 7,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "CAMotics", "url": "https://practi.city/solutions/camotics/" },{ "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },{ "title": "ChiliPeppr", "url": "https://practi.city/solutions/chilipeppr/" },{ "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "JAAMSIM", "url": "https://practi.city/solutions/jaamsim/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },{ "title": "SVGnest", "url": "https://practi.city/solutions/svgnest/" }
+    ],
+    "locations": [
+      { "title": "Simfac", "url": "https://practi.city/locations/simfac/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Maritime",
+    "slug": "maritime",
+    "url": "https://practi.city/tags/maritime/",
+    "count": 7,
+    "counts": {
+      "posts": 0,
+      "articles": 2,
+      "solutions": 3,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" }
+    ],
+    "solutions": [
+      { "title": "Bridge Command", "url": "https://practi.city/solutions/bridgecommand/" },{ "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" }
+    ],
+    "locations": [
+      { "title": "Mathesis", "url": "https://practi.city/locations/mathesis/" },{ "title": "Practiport", "url": "https://practi.city/locations/practiport/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Mathematics",
+    "slug": "mathematics",
+    "url": "https://practi.city/tags/mathematics/",
+    "count": 5,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 5,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },{ "title": "gprMax", "url": "https://practi.city/solutions/gprmax/" },{ "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" },{ "title": "OpenDSS", "url": "https://practi.city/solutions/opendss/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Negotiation",
+    "slug": "negotiation",
+    "url": "https://practi.city/tags/negotiation/",
+    "count": 9,
+    "counts": {
+      "posts": 0,
+      "articles": 8,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "A Student-Led Simulation of the UNFCCC Paris Climate Negotiations (COP21)", "url": "https://practi.city/articles/2026-4-1-astudentledsimulationoftheunfcccpar/" },{ "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },{ "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },{ "title": "Inaugural ICC Mediation Asia-Pacific Competition Final: Remarks by James Pearson (ACCI) and Live Simulated Commercial Mediation", "url": "https://practi.city/articles/2026-4-1-inauguraliccmediationasiapacificcom/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" }
+    ],
+    "solutions": [
+      { "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Networking",
+    "slug": "networking",
+    "url": "https://practi.city/tags/networking/",
+    "count": 6,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 5,
+      "locations": 0,
+      "events": 1
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "CupCarbon", "url": "https://practi.city/solutions/cupcarbon/" },{ "title": "GNS3", "url": "https://practi.city/solutions/gns3/" },{ "title": "HELICS", "url": "https://practi.city/solutions/helics/" },{ "title": "NS-3", "url": "https://practi.city/solutions/ns3/" },{ "title": "OMNeT++", "url": "https://practi.city/solutions/omnet/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "SwissMeet 2026: International Practice Enterprise Trade Fair", "url": "https://practi.city/events/2026-6-6-swissmeet2026/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Pascal",
+    "slug": "pascal",
+    "url": "https://practi.city/tags/pascal/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "OpenSimply", "url": "https://practi.city/solutions/opensimply/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "PHP",
+    "slug": "php",
+    "url": "https://practi.city/tags/php/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Physics",
+    "slug": "physics",
+    "url": "https://practi.city/tags/physics/",
+    "count": 18,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 17,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "ASALI", "url": "https://practi.city/solutions/asali/" },{ "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" },{ "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },{ "title": "gprMax", "url": "https://practi.city/solutions/gprmax/" },{ "title": "MFEM", "url": "https://practi.city/solutions/mfem/" },{ "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },{ "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },{ "title": "OpenParEM", "url": "https://practi.city/solutions/openparem/" },{ "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" },{ "title": "OpenRocket", "url": "https://practi.city/solutions/openrocket/" },{ "title": "Open Source Physics (OSP)", "url": "https://practi.city/solutions/opensourcephysics/" },{ "title": "OpenDSS", "url": "https://practi.city/solutions/opendss/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" },{ "title": "QBlade", "url": "https://practi.city/solutions/qblade/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" }
+    ],
+    "locations": [
+      { "title": "Piaget", "url": "https://practi.city/locations/piaget/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Police-Training",
+    "slug": "police-training",
+    "url": "https://practi.city/tags/police-training/",
+    "count": 11,
+    "counts": {
+      "posts": 0,
+      "articles": 9,
+      "solutions": 0,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "A Modular Law-Enforcement Training Village: Design, Scenarios, and Preparedness", "url": "https://practi.city/articles/2026-4-1-amodularlawenforcementtrainingvilla/" },{ "title": "A Scenario-Based Police Training Village in Singapore: Design, Resources, and Outcomes", "url": "https://practi.city/articles/2026-4-1-ascenariobasedpolicetrainingvillage/" },{ "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },{ "title": "Crowd Management Simulation : reaching the edge of what can be possibly simulated ?", "url": "https://practi.city/articles/2026-4-1-crowdmgtpolice/" },{ "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" },{ "title": "Full-Scale Active Shooter Response Drill at Fargo’s Davies High School — Report by Amy Unruh (WDAY 6 News)", "url": "https://practi.city/articles/2026-4-1-fullscaleactiveshooterresponsedrill/" },{ "title": "Hydra Suite Immersive Training for Missing Person Investigations in a Police Sciences Department", "url": "https://practi.city/articles/2026-4-1-hydrasuiteimmersivetrainingformissi/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Policest", "url": "https://practi.city/locations/policest/" },{ "title": "Smogside", "url": "https://practi.city/locations/smogside/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Policy",
+    "slug": "policy",
+    "url": "https://practi.city/tags/policy/",
+    "count": 14,
+    "counts": {
+      "posts": 0,
+      "articles": 12,
+      "solutions": 0,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Ten-Year Forecast 2014: Global Simulation Corps", "url": "https://practi.city/articles/2026-3-10-globalsimulationcorp/" },{ "title": "Cutting the Budget: A Classroom Simulation of Federal Spending Trade-offs", "url": "https://practi.city/articles/2026-4-1-cuttingthebudgetaclassroomsimulatio/" },{ "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },{ "title": "Georgetown Law’s National Security Crisis Simulation: Integrating Law and Policy", "url": "https://practi.city/articles/2026-4-1-georgetownlawsnationalsecuritycrisi/" },{ "title": "Immersive Poverty Simulation in Undergraduate Nursing and Nutrition Education (School of Nursing and Health Sciences)", "url": "https://practi.city/articles/2026-4-1-immersivepovertysimulationinundergr/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Cityhall", "url": "https://practi.city/locations/cityhall/" },{ "title": "Pansim", "url": "https://practi.city/locations/pansim/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Practice-Enterprise",
+    "slug": "practice-enterprise",
+    "url": "https://practi.city/tags/practice-enterprise/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 1
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "SwissMeet 2026: International Practice Enterprise Trade Fair", "url": "https://practi.city/events/2026-6-6-swissmeet2026/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "PractiCity",
+    "slug": "practicity",
+    "url": "https://practi.city/tags/practicity/",
+    "count": 2,
+    "counts": {
+      "posts": 2,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      { "title": "Ideas for New Practicity Microverse Locations", "url": "https://practi.city/Locations-Ideas/" },{ "title": "Understanding PractiCity blog", "url": "https://practi.city/Practicity-Introduction/" }
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Professional-Development",
+    "slug": "professional-development",
+    "url": "https://practi.city/tags/professional-development/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 1
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "ASCEND: Growing Community, Elevating Practice - 54th Annual International Experiential Education Conference", "url": "https://practi.city/events/2026-6-3-ascend54thannualinternationalconference/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Python",
+    "slug": "python",
+    "url": "https://practi.city/tags/python/",
+    "count": 15,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 15,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "BioSTEAM", "url": "https://practi.city/solutions/biosteam/" },{ "title": "Cantera", "url": "https://practi.city/solutions/cantera/" },{ "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "GNS3", "url": "https://practi.city/solutions/gns3/" },{ "title": "gprMax", "url": "https://practi.city/solutions/gprmax/" },{ "title": "HELICS", "url": "https://practi.city/solutions/helics/" },{ "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },{ "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" },{ "title": "Mosaik", "url": "https://practi.city/solutions/mosaik/" },{ "title": "NS-3", "url": "https://practi.city/solutions/ns3/" },{ "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" },{ "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" },{ "title": "Sfctools", "url": "https://practi.city/solutions/sfctools/" },{ "title": "Webots", "url": "https://practi.city/solutions/webots/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Reflective-Practice",
+    "slug": "reflective-practice",
+    "url": "https://practi.city/tags/reflective-practice/",
+    "count": 13,
+    "counts": {
+      "posts": 0,
+      "articles": 13,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Mock Conference - 25/10/16 - Transport in London", "url": "https://practi.city/articles/2026-4-1-londonmetunimockconf/" },{ "title": "Designing an Enterprise-wide Healthcare Simulation Program: Planning, Debriefing, and Interprofessional Collaboration", "url": "https://practi.city/articles/2026-4-1-designinganenterprisewidehealthcare/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Experiential Learning in the College of Arts and Sciences: The Dean's Summer Fellowship at the University of Dayton", "url": "https://practi.city/articles/2026-4-1-experientiallearninginthecollegeofa/" },{ "title": "Experiential Learning vs. Learning by Doing — Mark Koloff", "url": "https://practi.city/articles/2026-4-1-experientiallearningvslearningbydoi/" },{ "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },{ "title": "Hydra Suite Immersive Training for Missing Person Investigations in a Police Sciences Department", "url": "https://practi.city/articles/2026-4-1-hydrasuiteimmersivetrainingformissi/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },{ "title": "Sequential Simulation of Healthcare Pathways at Imperial College London", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationofhealthcarepat/" },{ "title": "Service and Experiential Learning at Loyola University Chicago (Loyola University Chicago)", "url": "https://practi.city/articles/2026-4-1-serviceandexperientiallearningatloy/" },{ "title": "Simulation to Support Adult Learners: Theoretical Foundations and Practice", "url": "https://practi.city/articles/2026-4-1-simulationtosupportadultlearnersthe/" },{ "title": "Top Tips for Designing and Facilitating Classroom Simulations", "url": "https://practi.city/articles/2026-4-1-toptipsfordesigningandfacilitatingc/" },{ "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Robotics",
+    "slug": "robotics",
+    "url": "https://practi.city/tags/robotics/",
+    "count": 4,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 3,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" }
+    ],
+    "solutions": [
+      { "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" },{ "title": "Webots", "url": "https://practi.city/solutions/webots/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Roleplay",
+    "slug": "roleplay",
+    "url": "https://practi.city/tags/roleplay/",
+    "count": 31,
+    "counts": {
+      "posts": 0,
+      "articles": 31,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ForReal Training Simulation Exercise", "url": "https://practi.city/articles/2026-3-10-forrealuk/" },{ "title": "A Student-Led Simulation of the UNFCCC Paris Climate Negotiations (COP21)", "url": "https://practi.city/articles/2026-4-1-astudentledsimulationoftheunfcccpar/" },{ "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },{ "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },{ "title": "Demonstrating the Arc of Mediation: Live Training Session on a Sibling Estate Dispute", "url": "https://practi.city/articles/2026-4-1-demonstratingthearcofmediationlivet/" },{ "title": "Employment Tribunal Simulation: Bulldog v Cumber Futures on Political Expression and Fair Dismissal", "url": "https://practi.city/articles/2026-4-1-employmenttribunalsimulationbulldog/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },{ "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },{ "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },{ "title": "Inaugural ICC Mediation Asia-Pacific Competition Final: Remarks by James Pearson (ACCI) and Live Simulated Commercial Mediation", "url": "https://practi.city/articles/2026-4-1-inauguraliccmediationasiapacificcom/" },{ "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "MILES: A Virtual Human Platform for Teaching Motivational Interviewing (USC Institute for Creative Technologies & School of Social Work)", "url": "https://practi.city/articles/2026-4-1-milesavirtualhumanplatformforteachi/" },{ "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },{ "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" },{ "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },{ "title": "Mock VC Term Sheet Negotiation: Serial Entrepreneur Dane and VC Brad (High Peaks Venture Partners)", "url": "https://practi.city/articles/2026-4-1-mockvctermsheetnegotiationserialent/" },{ "title": "Preparing a U.S. Pediatric Hospital for a Potential Ebola Patient: A Simulation-Based Readiness Exercise", "url": "https://practi.city/articles/2026-4-1-preparingauspediatrichospitalforapo/" },{ "title": "Reducing Medical Anxiety in Preschoolers Through Hospital Simulation Workshops in Northern Portugal", "url": "https://practi.city/articles/2026-4-1-reducingmedicalanxietyinpreschooler/" },{ "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "Sequential Simulation: Reenacting Patient Journeys to Engage Stakeholders in Healthcare", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationreenactingpatie/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },{ "title": "Simulation-Based Training for Delivering Bad News in Medicine (Dr. Satchford)", "url": "https://practi.city/articles/2026-4-1-simulationbasedtrainingfordeliverin/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "The Rehearsal Trailer by Nathan Fielder", "url": "https://practi.city/articles/2026-4-1-therehearsaltrailerbynathanfielder/" },{ "title": "Veronica Kitchen on Teaching World Politics Through Simulations and Games", "url": "https://practi.city/articles/2026-4-1-veronicakitchenonteachingworldpolit/" },{ "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Simulated-Workplace",
+    "slug": "simulated-workplace",
+    "url": "https://practi.city/tags/simulated-workplace/",
+    "count": 20,
+    "counts": {
+      "posts": 0,
+      "articles": 19,
+      "solutions": 0,
+      "locations": 1,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },{ "title": "HELVARTIS – 20 years of hands-on training", "url": "https://practi.city/articles/2026-3-10-helvartis/" },{ "title": "ERBXSIM simulation Real-World EMT Immersive Training", "url": "https://practi.city/articles/2026-4-1-erbxsimambulancesim/" },{ "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },{ "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },{ "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" },{ "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" },{ "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },{ "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },{ "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "Empowerment", "url": "https://practi.city/articles/2026-4-1-poemsimulatedworkplace/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "Right to Housing, Family Separation, and Lockout Rules in Temporary Emergency Accommodation under South Africa’s Constitution", "url": "https://practi.city/articles/2026-4-1-righttohousingfamilyseparationandlo/" },{ "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" },{ "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Ender", "url": "https://practi.city/locations/ender/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Simulation",
+    "slug": "simulation",
+    "url": "https://practi.city/tags/simulation/",
+    "count": 83,
+    "counts": {
+      "posts": 4,
+      "articles": 77,
+      "solutions": 0,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      { "title": "A list of simulation open source software to be added (05/2026)", "url": "https://practi.city/list-simulation-software/" },{ "title": "Understanding PractiCity blog", "url": "https://practi.city/Practicity-Introduction/" },{ "title": "Neurodiversity - A New Frontier for PractiCity", "url": "https://practi.city/Autism-Day/" },{ "title": "A list of simulation open source software to be added (03/2026)", "url": "https://practi.city/Sim-Software-to-be-added/" }
+    ],
+    "articles": [
+      { "title": "Learn by doing at the Building Leadership Simulation Centre", "url": "https://practi.city/articles/2026-3-10-blscconstructionsitesimulator/" },{ "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },{ "title": "ForReal Training Simulation Exercise", "url": "https://practi.city/articles/2026-3-10-forrealuk/" },{ "title": "Advocating experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos1/" },{ "title": "Running experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos2/" },{ "title": "ERBXSIM simulation Real-World EMT Immersive Training", "url": "https://practi.city/articles/2026-4-1-erbxsimambulancesim/" },{ "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" },{ "title": "A Modular Law-Enforcement Training Village: Design, Scenarios, and Preparedness", "url": "https://practi.city/articles/2026-4-1-amodularlawenforcementtrainingvilla/" },{ "title": "A Scenario-Based Police Training Village in Singapore: Design, Resources, and Outcomes", "url": "https://practi.city/articles/2026-4-1-ascenariobasedpolicetrainingvillage/" },{ "title": "A Stepwise Framework for Designing Educational Simulations", "url": "https://practi.city/articles/2026-4-1-astepwiseframeworkfordesigningeduca/" },{ "title": "A Student-Led Simulation of the UNFCCC Paris Climate Negotiations (COP21)", "url": "https://practi.city/articles/2026-4-1-astudentledsimulationoftheunfcccpar/" },{ "title": "Augmented Reality for Welding Training: Miller Electric's Augmented Arc", "url": "https://practi.city/articles/2026-4-1-augmentedrealityforweldingtrainingm/" },{ "title": "Blended Learning Simulation in the Classroom: Building Decision-Making Capacity (Ken, NexLearn Webinar)", "url": "https://practi.city/articles/2026-4-1-blendedlearningsimulationintheclass/" },{ "title": "Campus Active-Shooter Crisis Response Simulation and Media Management", "url": "https://practi.city/articles/2026-4-1-campusactiveshootercrisisresponsesi/" },{ "title": "Cutting the Budget: A Classroom Simulation of Federal Spending Trade-offs", "url": "https://practi.city/articles/2026-4-1-cuttingthebudgetaclassroomsimulatio/" },{ "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" },{ "title": "Designing an Enterprise-wide Healthcare Simulation Program: Planning, Debriefing, and Interprofessional Collaboration", "url": "https://practi.city/articles/2026-4-1-designinganenterprisewidehealthcare/" },{ "title": "Development of a Full-Scale Glass-Top Control Room Simulator for Operator Training", "url": "https://practi.city/articles/2026-4-1-developmentofafullscaleglasstopcont/" },{ "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },{ "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },{ "title": "Reproducing an entire manufacturing line and work environment for expriential learning", "url": "https://practi.city/articles/2026-4-1-elphnistonesimulatedworkenvt/" },{ "title": "Employment Tribunal Simulation: Bulldog v Cumber Futures on Political Expression and Fair Dismissal", "url": "https://practi.city/articles/2026-4-1-employmenttribunalsimulationbulldog/" },{ "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" },{ "title": "Experiencing Scarcity through a Life Simulation for Credit Union Professionals", "url": "https://practi.city/articles/2026-4-1-experiencingscarcitythroughalifesim/" },{ "title": "Experiential Diplomacy: Negotiation Simulation in International Relations Education", "url": "https://practi.city/articles/2026-4-1-experientialdiplomacynegotiationsim/" },{ "title": "Experiential Learning Strategies for Student-Centered Language Classrooms", "url": "https://practi.city/articles/2026-4-1-experientiallearningstrategiesforst/" },{ "title": "Experiential Simulation of South China Sea Boundary Negotiations at Penn State University", "url": "https://practi.city/articles/2026-4-1-experientialsimulationofsouthchinas/" },{ "title": "Forensic Accounting Education at WVU: Dr. Riley and Alumni on the FAFI Certification", "url": "https://practi.city/articles/2026-4-1-forensicaccountingeducationatwvudrr/" },{ "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },{ "title": "Full-Scale Active Shooter Response Drill at Fargo’s Davies High School — Report by Amy Unruh (WDAY 6 News)", "url": "https://practi.city/articles/2026-4-1-fullscaleactiveshooterresponsedrill/" },{ "title": "Georgetown Law’s National Security Crisis Simulation: Integrating Law and Policy", "url": "https://practi.city/articles/2026-4-1-georgetownlawsnationalsecuritycrisi/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" },{ "title": "Hydra Suite Immersive Training for Missing Person Investigations in a Police Sciences Department", "url": "https://practi.city/articles/2026-4-1-hydrasuiteimmersivetrainingformissi/" },{ "title": "Immersive Cabin Crew Training at Emirates: Simulation-Driven Safety and Service", "url": "https://practi.city/articles/2026-4-1-immersivecabincrewtrainingatemirate/" },{ "title": "Immersive Enterprise IT Simulations for Service Management Maturity", "url": "https://practi.city/articles/2026-4-1-immersiveenterpriseitsimulationsfor/" },{ "title": "Immersive Poverty Simulation in Undergraduate Nursing and Nutrition Education (School of Nursing and Health Sciences)", "url": "https://practi.city/articles/2026-4-1-immersivepovertysimulationinundergr/" },{ "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },{ "title": "Inside Air Canada's Flight Attendant Training Program at the Montreal Centre", "url": "https://practi.city/articles/2026-4-1-insideaircanadasflightattendanttrai/" },{ "title": "Interactive Simulation-Based Training for Australia's Construction Sector: The Building Leadership Simulation Center", "url": "https://practi.city/articles/2026-4-1-interactivesimulationbasedtrainingf/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "MILES: A Virtual Human Platform for Teaching Motivational Interviewing (USC Institute for Creative Technologies & School of Social Work)", "url": "https://practi.city/articles/2026-4-1-milesavirtualhumanplatformforteachi/" },{ "title": "Using mock trials as critical learning tool for experience", "url": "https://practi.city/articles/2026-4-1-mocktrialcommercialdispute/" },{ "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },{ "title": "Real Life Trauma Simulation Training by Orlando Medical Institute", "url": "https://practi.city/articles/2026-4-1-orlandotrainingfacilities/" },{ "title": "Patient-Specific Lifelike Medical Simulation for Safer Surgery (Peter Weinstock)", "url": "https://practi.city/articles/2026-4-1-patientspecificlifelikemedicalsimul/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "Preparing a U.S. Pediatric Hospital for a Potential Ebola Patient: A Simulation-Based Readiness Exercise", "url": "https://practi.city/articles/2026-4-1-preparingauspediatrichospitalforapo/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },{ "title": "Prosecutor v. Newbery: Admissibility, Complementarity, and Torture Evidence before the ICC (Anastasia Malenko)", "url": "https://practi.city/articles/2026-4-1-prosecutorvnewberyadmissibilitycomp/" },{ "title": "Reducing Medical Anxiety in Preschoolers Through Hospital Simulation Workshops in Northern Portugal", "url": "https://practi.city/articles/2026-4-1-reducingmedicalanxietyinpreschooler/" },{ "title": "Role-Play Simulations in Business Education: Undergraduate and Master’s-Level Implementation and Assessment", "url": "https://practi.city/articles/2026-4-1-roleplaysimulationsinbusinesseducat/" },{ "title": "Sequential Simulation of Healthcare Pathways at Imperial College London", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationofhealthcarepat/" },{ "title": "Sequential Simulation: Reenacting Patient Journeys to Engage Stakeholders in Healthcare", "url": "https://practi.city/articles/2026-4-1-sequentialsimulationreenactingpatie/" },{ "title": "Simulated Press Conference in Crisis Planning and Communication: Student Reflections", "url": "https://practi.city/articles/2026-4-1-simulatedpressconferenceincrisispla/" },{ "title": "Simulation-Based Learning for Enterprise IT Service Management", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforenterpris/" },{ "title": "Simulation-Based Learning for Physiotherapy Students: Integrating Theory and Practice", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforphysiothe/" },{ "title": "Simulation-Based Training for Delivering Bad News in Medicine (Dr. Satchford)", "url": "https://practi.city/articles/2026-4-1-simulationbasedtrainingfordeliverin/" },{ "title": "Simulations and Games in World Politics Teaching: An Interview with Dr. Veronica Kitchen", "url": "https://practi.city/articles/2026-4-1-simulationsandgamesinworldpoliticst/" },{ "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" },{ "title": "State of Texas v. Jordan Young: Opening Statements and Initial Testimony in a Manslaughter Trial", "url": "https://practi.city/articles/2026-4-1-stateoftexasvjordanyoungopeningstat/" },{ "title": "Student-Run Simulated Workplace: Experiential Learning and Workforce Preparation in High School", "url": "https://practi.city/articles/2026-4-1-studentrunsimulatedworkplaceexperie/" },{ "title": "The Rehearsal Trailer by Nathan Fielder", "url": "https://practi.city/articles/2026-4-1-therehearsaltrailerbynathanfielder/" },{ "title": "The Situation Room Experience: Simulating Foreign Policy Decision-Making", "url": "https://practi.city/articles/2026-4-1-thesituationroomexperiencesimulatin/" },{ "title": "Top Tips for Designing and Facilitating Classroom Simulations", "url": "https://practi.city/articles/2026-4-1-toptipsfordesigningandfacilitatingc/" },{ "title": "TSC Simulation's Virtual Control Room System for Operator Training and Assessment", "url": "https://practi.city/articles/2026-4-1-tscsimulationsvirtualcontrolroomsys/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" },{ "title": "Veronica Kitchen on Teaching World Politics Through Simulations and Games", "url": "https://practi.city/articles/2026-4-1-veronicakitchenonteachingworldpolit/" },{ "title": "Walking a Mile in a Police Officer’s Shoes: Media Immersion in Reality-Based Training at Toronto Police College", "url": "https://practi.city/articles/2026-4-1-walkingamileinapoliceofficersshoesm/" },{ "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" },{ "title": "Immersive In-Room Simulations for Enterprise IT Service Management Maturity", "url": "https://practi.city/articles/2026-4-3-immersiveinroomsimulationsforenterp/" },{ "title": "Model United Nations General Assembly: Proceedings on Child Soldiers and Nuclear Proliferation", "url": "https://practi.city/articles/2026-4-3-modelunitednationsgeneralassemblypr/" },{ "title": "Protocol for Managing Financial Fraud: A Case Study in Banking Security Assistance", "url": "https://practi.city/articles/2026-4-3-protocolformanagingfinancialfraudac/" },{ "title": "Defining and promoting Experiential Learning : from citations to a single tagline, from Kolb to Yoda", "url": "https://practi.city/articles/2026-6-1-aristotleandyoda/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Cinematrix", "url": "https://practi.city/locations/cinematrix/" },{ "title": "Ericsson", "url": "https://practi.city/locations/ericsson/" }
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Simulator",
+    "slug": "simulator",
+    "url": "https://practi.city/tags/simulator/",
+    "count": 62,
+    "counts": {
+      "posts": 0,
+      "articles": 13,
+      "solutions": 49,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ADC Well Control Simulation | Mastering Control with Simulator", "url": "https://practi.city/articles/2026-3-10-adcwellcontrolsimulation/" },{ "title": "ERBXSIM simulation Real-World EMT Immersive Training", "url": "https://practi.city/articles/2026-4-1-erbxsimambulancesim/" },{ "title": "How does the SIF-400, the training system for Industry 4.0, work?", "url": "https://practi.city/articles/2026-4-1-sif400smctraining/" },{ "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" },{ "title": "Experiential Earthquake Training: Kobe 1995 Simulation and Predicted Hanshin Scenario", "url": "https://practi.city/articles/2026-4-1-experientialearthquaketrainingkobe1/" },{ "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" },{ "title": "Immersive Cabin Crew Training at Emirates: Simulation-Driven Safety and Service", "url": "https://practi.city/articles/2026-4-1-immersivecabincrewtrainingatemirate/" },{ "title": "Inside Air Canada's Flight Attendant Training Program at the Montreal Centre", "url": "https://practi.city/articles/2026-4-1-insideaircanadasflightattendanttrai/" },{ "title": "Patient-Specific Lifelike Medical Simulation for Safer Surgery (Peter Weinstock)", "url": "https://practi.city/articles/2026-4-1-patientspecificlifelikemedicalsimul/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "SAP Transactions for Distribution Simulation Round 1: Pricing, Marketing, and Reporting", "url": "https://practi.city/articles/2026-4-1-saptransactionsfordistributionsimul/" },{ "title": "Soyuz Spacecraft Fire Response and Emergency Descent Procedures: Simulator Training Insights", "url": "https://practi.city/articles/2026-4-1-soyuzspacecraftfireresponseandemerg/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" }
+    ],
+    "solutions": [
+      { "title": "ASALI", "url": "https://practi.city/solutions/asali/" },{ "title": "BioSTEAM", "url": "https://practi.city/solutions/biosteam/" },{ "title": "Bridge Command", "url": "https://practi.city/solutions/bridgecommand/" },{ "title": "CAMotics", "url": "https://practi.city/solutions/camotics/" },{ "title": "CNC Web Simulator", "url": "https://practi.city/solutions/cncwebsim/" },{ "title": "ChiliPeppr", "url": "https://practi.city/solutions/chilipeppr/" },{ "title": "Citybound", "url": "https://practi.city/solutions/citybound/" },{ "title": "CupCarbon", "url": "https://practi.city/solutions/cupcarbon/" },{ "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" },{ "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" },{ "title": "FEniCS Project", "url": "https://practi.city/solutions/fenics/" },{ "title": "FlightGear", "url": "https://practi.city/solutions/flightgear/" },{ "title": "FreeFEM", "url": "https://practi.city/solutions/freefem/" },{ "title": "Fritzing", "url": "https://practi.city/solutions/fritzing/" },{ "title": "GNS3", "url": "https://practi.city/solutions/gns3/" },{ "title": "gprMax", "url": "https://practi.city/solutions/gprmax/" },{ "title": "HELICS", "url": "https://practi.city/solutions/helics/" },{ "title": "Insight Maker", "url": "https://practi.city/solutions/insightmaker/" },{ "title": "JAAMSIM", "url": "https://practi.city/solutions/jaamsim/" },{ "title": "MFEM", "url": "https://practi.city/solutions/mfem/" },{ "title": "Magentic-Marketplace", "url": "https://practi.city/solutions/magenticmarketplace/" },{ "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" },{ "title": "Mosaik", "url": "https://practi.city/solutions/mosaik/" },{ "title": "MyOpenLab", "url": "https://practi.city/solutions/myopenlab/" },{ "title": "NS-3", "url": "https://practi.city/solutions/ns3/" },{ "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },{ "title": "OMNeT++", "url": "https://practi.city/solutions/omnet/" },{ "title": "TU Delft Open Simulation Suite", "url": "https://practi.city/solutions/openclsim/" },{ "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" },{ "title": "OpenParEM", "url": "https://practi.city/solutions/openparem/" },{ "title": "Open Porous Media (OPM)", "url": "https://practi.city/solutions/openporousmedia/" },{ "title": "OpenRocket", "url": "https://practi.city/solutions/openrocket/" },{ "title": "OpenSimply", "url": "https://practi.city/solutions/opensimply/" },{ "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" },{ "title": "OpenDSS", "url": "https://practi.city/solutions/opendss/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" },{ "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },{ "title": "Overte", "url": "https://practi.city/solutions/overte/" },{ "title": "Project Chrono", "url": "https://practi.city/solutions/projectchrono/" },{ "title": "QBlade", "url": "https://practi.city/solutions/qblade/" },{ "title": "QGIS", "url": "https://practi.city/solutions/qgis/" },{ "title": "QuantReplay", "url": "https://practi.city/solutions/quantreplay/" },{ "title": "Rigs of Rods", "url": "https://practi.city/solutions/rigsofrods/" },{ "title": "SIREN", "url": "https://practi.city/solutions/siren/" },{ "title": "Sfctools", "url": "https://practi.city/solutions/sfctools/" },{ "title": "SimSEE", "url": "https://practi.city/solutions/simsee/" },{ "title": "Snap4City", "url": "https://practi.city/solutions/snap4city/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Social-Learning",
+    "slug": "social-learning",
+    "url": "https://practi.city/tags/social-learning/",
+    "count": 1,
+    "counts": {
+      "posts": 1,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      { "title": "Etienne & Beverly Wenger-Trayner (online seminar) : \"Intruding and Intruders within Social Learning Spaces\" ", "url": "https://practi.city/COP-Summit-2026/" }
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Teamwork",
+    "slug": "teamwork",
+    "url": "https://practi.city/tags/teamwork/",
+    "count": 17,
+    "counts": {
+      "posts": 0,
+      "articles": 16,
+      "solutions": 1,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "ADC Well Control Simulation | Mastering Control with Simulator", "url": "https://practi.city/articles/2026-3-10-adcwellcontrolsimulation/" },{ "title": "Running experiential simulations by Simon Usherwood", "url": "https://practi.city/articles/2026-3-10-simonusherwoodvideos2/" },{ "title": "Simulating large scale disaster and crisis management simulation involving multiple disciplines", "url": "https://practi.city/articles/2026-4-1-disastersimulation/" },{ "title": "DrillSIM 6000 Drilling and Well Control Simulator at Robert Gordon University", "url": "https://practi.city/articles/2026-4-1-drillsim6000drillingandwellcontrols/" },{ "title": "ESCAPE: A Real-Time Air Traffic Control Simulation Platform (EUROCONTROL)", "url": "https://practi.city/articles/2026-4-1-escapearealtimeairtrafficcontrolsim/" },{ "title": "From Learning Objectives to Gameplay: Designing a Crisis Negotiation Simulation", "url": "https://practi.city/articles/2026-4-1-fromlearningobjectivestogameplaydes/" },{ "title": "Global Virtual Teams at Yale: Student Reflections on a Cross-Border Operations Simulation", "url": "https://practi.city/articles/2026-4-1-globalvirtualteamsatyalestudentrefl/" },{ "title": "Interprofessional Emergency Simulation: Domestic Violence Scenario at a Homeland Security Education Center", "url": "https://practi.city/articles/2026-4-1-interprofessionalemergencysimulatio/" },{ "title": "Learning Business–IT Alignment via an Experiential ITSM Simulation", "url": "https://practi.city/articles/2026-4-1-learningbusinessitalignmentviaanexp/" },{ "title": "Learning Through Stakeholder Simulations: Student Reflections on Collaborative Decision-Making", "url": "https://practi.city/articles/2026-4-1-learningthroughstakeholdersimulatio/" },{ "title": "Patient-Specific Lifelike Medical Simulation for Safer Surgery (Peter Weinstock)", "url": "https://practi.city/articles/2026-4-1-patientspecificlifelikemedicalsimul/" },{ "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" },{ "title": "Principles of Building Evacuation Planning and Communication Systems", "url": "https://practi.city/articles/2026-4-1-principlesofbuildingevacuationplann/" },{ "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },{ "title": "Simulation-Based Learning for Enterprise IT Service Management", "url": "https://practi.city/articles/2026-4-1-simulationbasedlearningforenterpris/" },{ "title": "Student-Run Simulated Workplace: Experiential Learning and Workforce Preparation in High School", "url": "https://practi.city/articles/2026-4-1-studentrunsimulatedworkplaceexperie/" }
+    ],
+    "solutions": [
+      { "title": "Bridge Command", "url": "https://practi.city/solutions/bridgecommand/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Thermodynamics",
+    "slug": "thermodynamics",
+    "url": "https://practi.city/tags/thermodynamics/",
+    "count": 9,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 8,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Pilot-Scale Carbon Capture Training Under Pressure: Human Factors in an Offshore-Analog Control Room", "url": "https://practi.city/articles/2026-4-1-pilotscalecarboncapturetrainingunde/" }
+    ],
+    "solutions": [
+      { "title": "ASALI", "url": "https://practi.city/solutions/asali/" },{ "title": "BioSTEAM", "url": "https://practi.city/solutions/biosteam/" },{ "title": "Cantera", "url": "https://practi.city/solutions/cantera/" },{ "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" },{ "title": "Elmer FEM", "url": "https://practi.city/solutions/elmer/" },{ "title": "NeqSim", "url": "https://practi.city/solutions/neqsim/" },{ "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },{ "title": "OpenModelica", "url": "https://practi.city/solutions/openmodelica/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Trade-Fair",
+    "slug": "trade-fair",
+    "url": "https://practi.city/tags/trade-fair/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 1
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "SwissMeet 2026: International Practice Enterprise Trade Fair", "url": "https://practi.city/events/2026-6-6-swissmeet2026/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Urban-Planning",
+    "slug": "urban-planning",
+    "url": "https://practi.city/tags/urban-planning/",
+    "count": 11,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 10,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Mock Municipal Board Meeting Training — Sumner Davis and Janet Baird (MSU Extension)", "url": "https://practi.city/articles/2026-4-1-mockmunicipalboardmeetingtrainingsu/" }
+    ],
+    "solutions": [
+      { "title": "Citybound", "url": "https://practi.city/solutions/citybound/" },{ "title": "CupCarbon", "url": "https://practi.city/solutions/cupcarbon/" },{ "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "Kepler.gl", "url": "https://practi.city/solutions/kepler-gl/" },{ "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" },{ "title": "OpenDSS", "url": "https://practi.city/solutions/opendss/" },{ "title": "OpenTTD", "url": "https://practi.city/solutions/openttd/" },{ "title": "OSM2World", "url": "https://practi.city/solutions/osm2world/" },{ "title": "QGIS", "url": "https://practi.city/solutions/qgis/" },{ "title": "Snap4City", "url": "https://practi.city/solutions/snap4city/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Visualization",
+    "slug": "visualization",
+    "url": "https://practi.city/tags/visualization/",
+    "count": 16,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 16,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      { "title": "CAMotics", "url": "https://practi.city/solutions/camotics/" },{ "title": "ChiliPeppr", "url": "https://practi.city/solutions/chilipeppr/" },{ "title": "Citybound", "url": "https://practi.city/solutions/citybound/" },{ "title": "CupCarbon", "url": "https://practi.city/solutions/cupcarbon/" },{ "title": "DWSIM", "url": "https://practi.city/solutions/dwsim/" },{ "title": "Eclipse SUMO", "url": "https://practi.city/solutions/eclipsesumo/" },{ "title": "Insight Maker", "url": "https://practi.city/solutions/insightmaker/" },{ "title": "Kepler.gl", "url": "https://practi.city/solutions/kepler-gl/" },{ "title": "MapServer", "url": "https://practi.city/solutions/mapserver/" },{ "title": "OpenFOAM", "url": "https://practi.city/solutions/openfoam/" },{ "title": "OpenRocket", "url": "https://practi.city/solutions/openrocket/" },{ "title": "OpenSimply", "url": "https://practi.city/solutions/opensimply/" },{ "title": "Overte", "url": "https://practi.city/solutions/overte/" },{ "title": "QGIS", "url": "https://practi.city/solutions/qgis/" },{ "title": "SIREN", "url": "https://practi.city/solutions/siren/" },{ "title": "SVGnest", "url": "https://practi.city/solutions/svgnest/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Vocational-Training",
+    "slug": "vocational-training",
+    "url": "https://practi.city/tags/vocational-training/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 0,
+      "solutions": 0,
+      "locations": 0,
+      "events": 1
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      { "title": "SwissMeet 2026: International Practice Enterprise Trade Fair", "url": "https://practi.city/events/2026-6-6-swissmeet2026/" }
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "VR/AR",
+    "slug": "vr-ar",
+    "url": "https://practi.city/tags/vr-ar/",
+    "count": 3,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 2,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Augmented Reality for Welding Training: Miller Electric's Augmented Arc", "url": "https://practi.city/articles/2026-4-1-augmentedrealityforweldingtrainingm/" }
+    ],
+    "solutions": [
+      { "title": "OpenSimulator", "url": "https://practi.city/solutions/opensimulator/" },{ "title": "Overte", "url": "https://practi.city/solutions/overte/" }
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Workforce Development",
+    "slug": "workforce-development",
+    "url": "https://practi.city/tags/workforce-development/",
+    "count": 1,
+    "counts": {
+      "posts": 0,
+      "articles": 1,
+      "solutions": 0,
+      "locations": 0,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Day One: A Dynamic Online Role-Play System for Scalable Call Center Training and Analytics", "url": "https://practi.city/articles/2026-4-1-dayoneadynamiconlineroleplaysystemf/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      
+    ],
+    "events": [
+      
+    ]
+  },
+  
+  
+  
+  
+  
+  
+  
+  {
+    "name": "Workforce-Development",
+    "slug": "workforce-development",
+    "url": "https://practi.city/tags/workforce-development/",
+    "count": 23,
+    "counts": {
+      "posts": 0,
+      "articles": 21,
+      "solutions": 0,
+      "locations": 2,
+      "events": 0
+    },
+    "posts": [
+      
+    ],
+    "articles": [
+      { "title": "Reproducing an entire plant. Learning by doing in the manufacturing, IoT and Safety domains", "url": "https://practi.city/articles/2026-3-10-emersonsimulatedplant/" },{ "title": "ForReal Training Simulation Exercise", "url": "https://practi.city/articles/2026-3-10-forrealuk/" },{ "title": "Ten-Year Forecast 2014: Global Simulation Corps", "url": "https://practi.city/articles/2026-3-10-globalsimulationcorp/" },{ "title": "HELVARTIS – 20 years of hands-on training", "url": "https://practi.city/articles/2026-3-10-helvartis/" },{ "title": "A Modular Law-Enforcement Training Village: Design, Scenarios, and Preparedness", "url": "https://practi.city/articles/2026-4-1-amodularlawenforcementtrainingvilla/" },{ "title": "Bridging the Graduate-to-Work Gap: Like Literally's Model for Early-Career Training, Manager Enablement, and Peer Video Learning", "url": "https://practi.city/articles/2026-4-1-bridgingthegraduatetoworkgaplikelit/" },{ "title": "Design and Implementation of a Hands-On Fire Protection Training Center — Randy Corson, CORSON Fire & Security", "url": "https://practi.city/articles/2026-4-1-designandimplementationofahandsonfi/" },{ "title": "From Classroom to Courtroom: A 3-Day Litigation Skills Workshop with Practitioners", "url": "https://practi.city/articles/2026-4-1-fromclassroomtocourtrooma3daylitiga/" },{ "title": "From Training to Learning: Social and Informal, Learner-Centric Workplace Development", "url": "https://practi.city/articles/2026-4-1-fromtrainingtolearningsocialandinfo/" },{ "title": "GSE Systems: High-Fidelity Power Plant Operator Training Simulators", "url": "https://practi.city/articles/2026-4-1-gsesystemshighfidelitypowerplantope/" },{ "title": "Implementing the Practice Firm (Virtual Enterprise) Model at Coleg Morgannwg (Coleg Morgannwg)", "url": "https://practi.city/articles/2026-4-1-implementingthepracticefirmvirtuale/" },{ "title": "Interpreter-Mediated Court Testimony of Kit Manville on Ashgate Farm Incidents", "url": "https://practi.city/articles/2026-4-1-interpretermediatedcourttestimonyof/" },{ "title": "Mock Accreditation in an Indian Call Centre: Preparing Trainees for Live Customer Calls", "url": "https://practi.city/articles/2026-4-1-mockaccreditationinanindiancallcent/" },{ "title": "Mooting and Advocacy Training in the Victoria University Law Degree", "url": "https://practi.city/articles/2026-4-1-mootingandadvocacytraininginthevict/" },{ "title": "Real Life Trauma Simulation Training by Orlando Medical Institute", "url": "https://practi.city/articles/2026-4-1-orlandotrainingfacilities/" },{ "title": "Patient-Specific Lifelike Medical Simulation for Safer Surgery (Peter Weinstock)", "url": "https://practi.city/articles/2026-4-1-patientspecificlifelikemedicalsimul/" },{ "title": "Principles of Crisis Resource Management in Healthcare", "url": "https://practi.city/articles/2026-4-1-principlesofcrisisresourcemanagemen/" },{ "title": "Simulated Workplace and West Virginia State Parks: Student-Built Picnic Tables for Watoga State Park (Interview with Mark Odell)", "url": "https://practi.city/articles/2026-4-1-simulatedworkplaceandwestvirginiast/" },{ "title": "Student Internship Narratives in Liberal Arts: Bennett-Guzman, Shah, and Abdi at the University of Minnesota", "url": "https://practi.city/articles/2026-4-1-studentinternshipnarrativesinlibera/" },{ "title": "U.S. Navy Flooding Damage-Control Training in Sasebo (Petty Officer Zach Kreitzer)", "url": "https://practi.city/articles/2026-4-1-usnavyfloodingdamagecontroltraining/" },{ "title": "Bridging Classroom and Industry: Simulation-Based Learning in Media Education by Myra Evans", "url": "https://practi.city/articles/2026-4-3-bridging-classroom-and-industry-simulation-based-learning-in/" }
+    ],
+    "solutions": [
+      
+    ],
+    "locations": [
+      { "title": "Dghosp", "url": "https://practi.city/locations/dghosp/" },{ "title": "Firest", "url": "https://practi.city/locations/firest/" }
+    ],
+    "events": [
+      
+    ]
+  }
+  
+]
